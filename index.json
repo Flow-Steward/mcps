@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-11-29.0f3347be",
-  "published_at": "2026-11-29T14:35:18Z",
+  "catalog_revision": "2026-11-30.d63f3413",
+  "published_at": "2026-11-30T17:25:26Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -899,7 +899,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.9.4"
+            "version": "2.9.5"
           }
         ],
         "remotes": [
@@ -912,15 +912,15 @@
           "source": "github",
           "url": "https://github.com/appwrite/mcp"
         },
-        "version": "2.9.4",
+        "version": "2.9.5",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "appwrite",
-            "revision": 21,
+            "revision": 22,
             "status": "active",
             "source": {
               "registry": "io.github.appwrite/mcp",
-              "version": "2.9.4"
+              "version": "2.9.5"
             },
             "title": "Appwrite",
             "summary": "Manage Appwrite Cloud projects, databases, users, functions, storage, and messaging, and search the docs.",
@@ -1091,17 +1091,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/appwrite",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-29T14:35:18Z"
+            "updated_at": "2026-11-30T17:25:26Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-29T00:23:07.540415Z",
+          "publishedAt": "2026-11-30T00:23:19.404353Z",
           "status": "active",
-          "statusChangedAt": "2026-11-29T00:23:07.540415Z",
-          "updatedAt": "2026-11-29T00:23:07.540415Z"
+          "statusChangedAt": "2026-11-30T00:23:19.404353Z",
+          "updatedAt": "2026-11-30T00:23:19.404353Z"
         }
       }
     },
@@ -2259,16 +2259,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.187.1",
+        "version": "0.189.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 20,
+            "revision": 21,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.187.1"
+              "version": "0.189.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2309,17 +2309,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-11-29T14:35:18Z"
+            "updated_at": "2026-11-30T17:25:26Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-28T17:15:39.359358Z",
+          "publishedAt": "2026-11-30T14:46:50.757227Z",
           "status": "active",
-          "statusChangedAt": "2026-11-28T17:15:39.359358Z",
-          "updatedAt": "2026-11-28T17:15:39.359358Z"
+          "statusChangedAt": "2026-11-30T14:46:50.757227Z",
+          "updatedAt": "2026-11-30T14:46:50.757227Z"
         }
       }
     },
@@ -7149,16 +7149,16 @@
           "url": "https://github.com/coinpaprika/dexpaprika-mcp"
         },
         "title": "DexPaprika",
-        "version": "2.12.3",
+        "version": "2.12.4",
         "websiteUrl": "https://docs.dexpaprika.com/ai-integration/hosted-mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "dexpaprika",
-            "revision": 5,
+            "revision": 6,
             "status": "active",
             "source": {
               "registry": "com.dexpaprika/dexpaprika",
-              "version": "2.12.3"
+              "version": "2.12.4"
             },
             "title": "DexPaprika",
             "summary": "Look up DEX pools, token prices, OHLCV data, and transactions across blockchain networks.",
@@ -7195,17 +7195,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/dexpaprika",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-20T14:21:41Z"
+            "updated_at": "2026-11-30T17:25:26Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-20T11:30:12.875682Z",
+          "publishedAt": "2026-11-30T16:10:01.060971Z",
           "status": "active",
-          "statusChangedAt": "2026-11-20T11:30:12.875682Z",
-          "updatedAt": "2026-11-20T11:30:12.875682Z"
+          "statusChangedAt": "2026-11-30T16:10:01.060971Z",
+          "updatedAt": "2026-11-30T16:10:01.060971Z"
         }
       }
     },
@@ -7707,7 +7707,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.0.17"
+            "version": "2.0.19"
           }
         ],
         "remotes": [
@@ -7731,15 +7731,15 @@
           "source": "github",
           "url": "https://github.com/EduBase/MCP"
         },
-        "version": "2.0.17",
+        "version": "2.0.19",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "edubase",
-            "revision": 10,
+            "revision": 11,
             "status": "active",
             "source": {
               "registry": "io.github.EduBase/MCP",
-              "version": "2.0.17"
+              "version": "2.0.19"
             },
             "title": "EduBase",
             "summary": "Create and manage EduBase quizzes, exams, questions, users, and classes on the EduBase e-learning platform.",
@@ -7786,17 +7786,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/edubase",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-29T14:35:18Z"
+            "updated_at": "2026-11-30T17:25:26Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-29T13:24:58.64556Z",
+          "publishedAt": "2026-11-30T10:55:21.070817Z",
           "status": "active",
-          "statusChangedAt": "2026-11-29T13:24:58.64556Z",
-          "updatedAt": "2026-11-29T13:24:58.64556Z"
+          "statusChangedAt": "2026-11-30T10:55:21.070817Z",
+          "updatedAt": "2026-11-30T10:55:21.070817Z"
         }
       }
     },
