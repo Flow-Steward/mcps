@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-11-30.d63f3413",
-  "published_at": "2026-11-30T17:25:26Z",
+  "catalog_revision": "2026-12-02.6a986d5e",
+  "published_at": "2026-12-02T00:20:11Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -889,17 +889,32 @@
     },
     {
       "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "description": "Build and deploy backends: auth, Postgres/MySQL/vector databases, storage, functions, hosting, CDN",
         "name": "io.github.appwrite/mcp",
         "packages": [
           {
+            "environmentVariables": [
+              {
+                "description": "Your Appwrite project ID. Leave it and APPWRITE_API_KEY unset to let the agent create a temporary Appwrite Zero project without an account.",
+                "name": "APPWRITE_PROJECT_ID"
+              },
+              {
+                "description": "An API key for that project. Leave it and APPWRITE_PROJECT_ID unset to use Appwrite Zero.",
+                "isSecret": true,
+                "name": "APPWRITE_API_KEY"
+              },
+              {
+                "description": "Your Appwrite API endpoint. Defaults to https://cloud.appwrite.io/v1.",
+                "name": "APPWRITE_ENDPOINT"
+              }
+            ],
             "identifier": "mcp-server-appwrite",
             "registryType": "pypi",
             "transport": {
               "type": "stdio"
             },
-            "version": "2.9.5"
+            "version": "2.12.1"
           }
         ],
         "remotes": [
@@ -912,15 +927,15 @@
           "source": "github",
           "url": "https://github.com/appwrite/mcp"
         },
-        "version": "2.9.5",
+        "version": "2.12.1",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "appwrite",
-            "revision": 22,
+            "revision": 23,
             "status": "active",
             "source": {
               "registry": "io.github.appwrite/mcp",
-              "version": "2.9.5"
+              "version": "2.12.1"
             },
             "title": "Appwrite",
             "summary": "Manage Appwrite Cloud projects, databases, users, functions, storage, and messaging, and search the docs.",
@@ -1091,17 +1106,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/appwrite",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-30T17:25:26Z"
+            "updated_at": "2026-12-02T00:20:11Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-30T00:23:19.404353Z",
+          "publishedAt": "2026-12-01T16:34:50.525426Z",
           "status": "active",
-          "statusChangedAt": "2026-11-30T00:23:19.404353Z",
-          "updatedAt": "2026-11-30T00:23:19.404353Z"
+          "statusChangedAt": "2026-12-01T16:34:50.525426Z",
+          "updatedAt": "2026-12-01T16:34:50.525426Z"
         }
       }
     },
@@ -2259,16 +2274,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.189.0",
+        "version": "0.190.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 21,
+            "revision": 22,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.189.0"
+              "version": "0.190.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2309,17 +2324,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-11-30T17:25:26Z"
+            "updated_at": "2026-12-02T00:20:11Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-30T14:46:50.757227Z",
+          "publishedAt": "2026-12-01T09:44:19.087175Z",
           "status": "active",
-          "statusChangedAt": "2026-11-30T14:46:50.757227Z",
-          "updatedAt": "2026-11-30T14:46:50.757227Z"
+          "statusChangedAt": "2026-12-01T09:44:19.087175Z",
+          "updatedAt": "2026-12-01T09:44:19.087175Z"
         }
       }
     },
@@ -7049,16 +7064,16 @@
           "source": "github",
           "url": "https://github.com/DevCycleHQ/cli"
         },
-        "version": "6.6.2",
+        "version": "6.7.0",
         "websiteUrl": "https://docs.devcycle.com/cli-mcp/mcp-getting-started",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "devcycle",
-            "revision": 4,
+            "revision": 5,
             "status": "active",
             "source": {
               "registry": "com.devcycle/mcp",
-              "version": "6.6.2"
+              "version": "6.7.0"
             },
             "title": "DevCycle",
             "summary": "Create and manage DevCycle feature flags, variations, and targeting, and review audit history.",
@@ -7099,17 +7114,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/devcycle",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-26T15:48:12Z"
+            "updated_at": "2026-12-02T00:20:11Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-24T20:27:21.117237Z",
+          "publishedAt": "2026-12-01T17:52:18.601527Z",
           "status": "active",
-          "statusChangedAt": "2026-11-24T20:27:21.117237Z",
-          "updatedAt": "2026-11-24T20:27:21.117237Z"
+          "statusChangedAt": "2026-12-01T17:52:18.601527Z",
+          "updatedAt": "2026-12-01T17:52:18.601527Z"
         }
       }
     },
@@ -9594,7 +9609,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "1.19.19"
+            "version": "1.19.20"
           }
         ],
         "remotes": [
@@ -9608,16 +9623,16 @@
           "url": "https://github.com/fulcradynamics/fulcra-context-mcp"
         },
         "title": "Fulcra",
-        "version": "1.19.19",
+        "version": "1.19.20",
         "websiteUrl": "https://fulcradynamics.com",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "fulcra-context",
-            "revision": 10,
+            "revision": 11,
             "status": "active",
             "source": {
               "registry": "com.fulcradynamics/context",
-              "version": "1.19.19"
+              "version": "1.19.20"
             },
             "title": "Fulcra Context",
             "summary": "Read your personal health, workout, sleep, location, and calendar data collected in Fulcra Context.",
@@ -9663,17 +9678,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/fulcra-context",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-26T15:48:12Z"
+            "updated_at": "2026-12-02T00:20:11Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-24T22:41:44.939386Z",
+          "publishedAt": "2026-12-01T20:28:13.877441Z",
           "status": "active",
-          "statusChangedAt": "2026-11-24T22:41:44.939386Z",
-          "updatedAt": "2026-11-24T22:41:44.939386Z"
+          "statusChangedAt": "2026-12-01T20:28:13.877441Z",
+          "updatedAt": "2026-12-01T20:28:13.877441Z"
         }
       }
     },
@@ -19671,7 +19686,7 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-        "description": "Official Notion MCP server",
+        "description": "Notion's official MCP server: search, read, and update your Notion workspace from AI tools.",
         "name": "com.notion/mcp",
         "remotes": [
           {
@@ -19683,16 +19698,15 @@
             "url": "https://mcp.notion.com/sse"
           }
         ],
-        "repository": {},
-        "version": "1.0.1",
+        "version": "1.2.0",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "notion",
-            "revision": 4,
+            "revision": 5,
             "status": "active",
             "source": {
               "registry": "com.notion/mcp",
-              "version": "1.0.1"
+              "version": "1.2.0"
             },
             "title": "Notion",
             "summary": "Search, read, and update Notion pages and databases, and create new pages in the workspaces you authorize.",
@@ -19739,17 +19753,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/notion",
             "added_at": "2026-10-10T12:49:13Z",
-            "updated_at": "2026-10-11T15:37:11Z"
+            "updated_at": "2026-12-02T00:20:11Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2025-09-11T22:25:50.737872Z",
+          "publishedAt": "2026-11-30T19:36:23.160943Z",
           "status": "active",
-          "statusChangedAt": "2025-09-11T22:25:50.737872Z",
-          "updatedAt": "2025-09-11T22:25:50.737872Z"
+          "statusChangedAt": "2026-11-30T19:36:23.160943Z",
+          "updatedAt": "2026-11-30T19:36:23.160943Z"
         }
       }
     },
