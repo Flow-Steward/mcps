@@ -2,15 +2,15 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2025-09-11T22:25:50.737872Z",
+      "publishedAt": "2026-11-30T19:36:23.160943Z",
       "status": "active",
-      "statusChangedAt": "2025-09-11T22:25:50.737872Z",
-      "updatedAt": "2025-09-11T22:25:50.737872Z"
+      "statusChangedAt": "2026-11-30T19:36:23.160943Z",
+      "updatedAt": "2026-11-30T19:36:23.160943Z"
     }
   },
   "server": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-    "description": "Official Notion MCP server",
+    "description": "Notion's official MCP server: search, read, and update your Notion workspace from AI tools.",
     "name": "com.notion/mcp",
     "remotes": [
       {
@@ -22,7 +22,6 @@
         "url": "https://mcp.notion.com/sse"
       }
     ],
-    "repository": {},
-    "version": "1.0.1"
+    "version": "1.2.0"
   }
 }
