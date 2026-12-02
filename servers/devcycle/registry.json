@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-24T20:27:21.117237Z",
+      "publishedAt": "2026-12-01T17:52:18.601527Z",
       "status": "active",
-      "statusChangedAt": "2026-11-24T20:27:21.117237Z",
-      "updatedAt": "2026-11-24T20:27:21.117237Z"
+      "statusChangedAt": "2026-12-01T17:52:18.601527Z",
+      "updatedAt": "2026-12-01T17:52:18.601527Z"
     }
   },
   "server": {
@@ -26,7 +26,7 @@
       "source": "github",
       "url": "https://github.com/DevCycleHQ/cli"
     },
-    "version": "6.6.2",
+    "version": "6.7.0",
     "websiteUrl": "https://docs.devcycle.com/cli-mcp/mcp-getting-started"
   }
 }

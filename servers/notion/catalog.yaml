@@ -1,5 +1,5 @@
 # Reviewed 2026-10-10: https://developers.notion.com/docs/get-started-with-mcp names https://mcp.notion.com/mcp; sign-in is OAuth with dynamic client registration.
-revision: 4
+revision: 5
 source:
   registry: com.notion/mcp
 title: Notion

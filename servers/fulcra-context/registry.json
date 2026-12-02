@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-24T22:41:44.939386Z",
+      "publishedAt": "2026-12-01T20:28:13.877441Z",
       "status": "active",
-      "statusChangedAt": "2026-11-24T22:41:44.939386Z",
-      "updatedAt": "2026-11-24T22:41:44.939386Z"
+      "statusChangedAt": "2026-12-01T20:28:13.877441Z",
+      "updatedAt": "2026-12-01T20:28:13.877441Z"
     }
   },
   "server": {
@@ -28,7 +28,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "1.19.19"
+        "version": "1.19.20"
       }
     ],
     "remotes": [
@@ -42,7 +42,7 @@
       "url": "https://github.com/fulcradynamics/fulcra-context-mcp"
     },
     "title": "Fulcra",
-    "version": "1.19.19",
+    "version": "1.19.20",
     "websiteUrl": "https://fulcradynamics.com"
   }
 }

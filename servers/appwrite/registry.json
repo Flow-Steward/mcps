@@ -2,24 +2,39 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-30T00:23:19.404353Z",
+      "publishedAt": "2026-12-01T16:34:50.525426Z",
       "status": "active",
-      "statusChangedAt": "2026-11-30T00:23:19.404353Z",
-      "updatedAt": "2026-11-30T00:23:19.404353Z"
+      "statusChangedAt": "2026-12-01T16:34:50.525426Z",
+      "updatedAt": "2026-12-01T16:34:50.525426Z"
     }
   },
   "server": {
-    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "description": "Build and deploy backends: auth, Postgres/MySQL/vector databases, storage, functions, hosting, CDN",
     "name": "io.github.appwrite/mcp",
     "packages": [
       {
+        "environmentVariables": [
+          {
+            "description": "Your Appwrite project ID. Leave it and APPWRITE_API_KEY unset to let the agent create a temporary Appwrite Zero project without an account.",
+            "name": "APPWRITE_PROJECT_ID"
+          },
+          {
+            "description": "An API key for that project. Leave it and APPWRITE_PROJECT_ID unset to use Appwrite Zero.",
+            "isSecret": true,
+            "name": "APPWRITE_API_KEY"
+          },
+          {
+            "description": "Your Appwrite API endpoint. Defaults to https://cloud.appwrite.io/v1.",
+            "name": "APPWRITE_ENDPOINT"
+          }
+        ],
         "identifier": "mcp-server-appwrite",
         "registryType": "pypi",
         "transport": {
           "type": "stdio"
         },
-        "version": "2.9.5"
+        "version": "2.12.1"
       }
     ],
     "remotes": [
@@ -32,6 +47,6 @@
       "source": "github",
       "url": "https://github.com/appwrite/mcp"
     },
-    "version": "2.9.5"
+    "version": "2.12.1"
   }
 }
