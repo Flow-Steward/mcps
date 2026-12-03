@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-02.6a986d5e",
-  "published_at": "2026-12-02T00:20:11Z",
+  "catalog_revision": "2026-12-03.5d86e3f7",
+  "published_at": "2026-12-03T05:34:41Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -737,29 +737,38 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io.",
+        "icons": [
+          {
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ],
+            "src": "https://www.apollo.io/icon.svg"
+          }
+        ],
         "name": "io.github.apolloio/apollo-mcp",
-        "description": "Prospect, enrich leads, and manage outreach sequences with Apollo.io.",
-        "title": "Apollo.io",
-        "repository": {
-          "url": "https://github.com/apolloio/apollo-mcp-plugin.git",
-          "source": "github"
-        },
-        "version": "0.1.1",
-        "websiteUrl": "https://www.apollo.io/",
         "remotes": [
           {
             "type": "streamable-http",
             "url": "https://mcp.apollo.io/mcp"
           }
         ],
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/apolloio/apollo-mcp-plugin.git"
+        },
+        "title": "Apollo.io",
+        "version": "0.1.2",
+        "websiteUrl": "https://docs.apollo.io/docs/apollo-mcp",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "apollo-io",
-            "revision": 2,
+            "revision": 3,
             "status": "active",
             "source": {
               "registry": "io.github.apolloio/apollo-mcp",
-              "version": "0.1.1"
+              "version": "0.1.2"
             },
             "title": "Apollo.io",
             "summary": "Search and enrich people and companies, manage contacts, lists, sequences, and tasks in Apollo.",
@@ -873,17 +882,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/apollo-io",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-14T19:44:57Z"
+            "updated_at": "2026-12-03T05:34:41Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-02T14:59:32.505932Z",
           "status": "active",
-          "statusChangedAt": "2026-07-20T16:29:15.047685Z",
-          "publishedAt": "2026-07-20T16:29:15.047685Z",
-          "updatedAt": "2026-07-20T16:29:15.047685Z",
-          "isLatest": true
+          "statusChangedAt": "2026-12-02T14:59:32.505932Z",
+          "updatedAt": "2026-12-02T14:59:32.505932Z"
         }
       }
     },
@@ -914,7 +923,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.12.1"
+            "version": "2.15.1"
           }
         ],
         "remotes": [
@@ -927,15 +936,15 @@
           "source": "github",
           "url": "https://github.com/appwrite/mcp"
         },
-        "version": "2.12.1",
+        "version": "2.15.1",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "appwrite",
-            "revision": 23,
+            "revision": 24,
             "status": "active",
             "source": {
               "registry": "io.github.appwrite/mcp",
-              "version": "2.12.1"
+              "version": "2.15.1"
             },
             "title": "Appwrite",
             "summary": "Manage Appwrite Cloud projects, databases, users, functions, storage, and messaging, and search the docs.",
@@ -1106,17 +1115,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/appwrite",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-02T00:20:11Z"
+            "updated_at": "2026-12-03T05:34:41Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-01T16:34:50.525426Z",
+          "publishedAt": "2026-12-03T00:29:39.584188Z",
           "status": "active",
-          "statusChangedAt": "2026-12-01T16:34:50.525426Z",
-          "updatedAt": "2026-12-01T16:34:50.525426Z"
+          "statusChangedAt": "2026-12-03T00:29:39.584188Z",
+          "updatedAt": "2026-12-03T00:29:39.584188Z"
         }
       }
     },
@@ -2274,16 +2283,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.190.0",
+        "version": "0.192.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 22,
+            "revision": 23,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.190.0"
+              "version": "0.192.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2324,17 +2333,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-02T00:20:11Z"
+            "updated_at": "2026-12-03T05:34:41Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-01T09:44:19.087175Z",
+          "publishedAt": "2026-12-02T18:31:42.685582Z",
           "status": "active",
-          "statusChangedAt": "2026-12-01T09:44:19.087175Z",
-          "updatedAt": "2026-12-01T09:44:19.087175Z"
+          "statusChangedAt": "2026-12-02T18:31:42.685582Z",
+          "updatedAt": "2026-12-02T18:31:42.685582Z"
         }
       }
     },
@@ -2441,15 +2450,15 @@
           "url": "https://github.com/bitrise-io/bitrise-mcp"
         },
         "title": "Bitrise",
-        "version": "2.10.0",
+        "version": "2.11.1",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bitrise",
-            "revision": 4,
+            "revision": 5,
             "status": "active",
             "source": {
               "registry": "io.github.bitrise-io/bitrise-mcp",
-              "version": "2.10.0"
+              "version": "2.11.1"
             },
             "title": "Bitrise",
             "summary": "Manage Bitrise apps, trigger and inspect CI builds, read build logs, and download build artifacts.",
@@ -2495,17 +2504,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bitrise",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-14T19:26:32Z"
+            "updated_at": "2026-12-03T05:34:41Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-10T14:28:06.130716Z",
+          "publishedAt": "2026-12-02T16:32:20.647128Z",
           "status": "active",
-          "statusChangedAt": "2026-11-10T14:28:06.130716Z",
-          "updatedAt": "2026-11-10T14:28:06.130716Z"
+          "statusChangedAt": "2026-12-02T16:32:20.647128Z",
+          "updatedAt": "2026-12-02T16:32:20.647128Z"
         }
       }
     },
@@ -7722,7 +7731,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.0.19"
+            "version": "2.0.21"
           }
         ],
         "remotes": [
@@ -7746,15 +7755,15 @@
           "source": "github",
           "url": "https://github.com/EduBase/MCP"
         },
-        "version": "2.0.19",
+        "version": "2.0.21",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "edubase",
-            "revision": 11,
+            "revision": 12,
             "status": "active",
             "source": {
               "registry": "io.github.EduBase/MCP",
-              "version": "2.0.19"
+              "version": "2.0.21"
             },
             "title": "EduBase",
             "summary": "Create and manage EduBase quizzes, exams, questions, users, and classes on the EduBase e-learning platform.",
@@ -7801,17 +7810,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/edubase",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-30T17:25:26Z"
+            "updated_at": "2026-12-03T05:34:41Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-30T10:55:21.070817Z",
+          "publishedAt": "2026-12-02T15:10:51.193876Z",
           "status": "active",
-          "statusChangedAt": "2026-11-30T10:55:21.070817Z",
-          "updatedAt": "2026-11-30T10:55:21.070817Z"
+          "statusChangedAt": "2026-12-02T15:10:51.193876Z",
+          "updatedAt": "2026-12-02T15:10:51.193876Z"
         }
       }
     },
