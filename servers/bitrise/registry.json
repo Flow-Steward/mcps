@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-10T14:28:06.130716Z",
+      "publishedAt": "2026-12-02T16:32:20.647128Z",
       "status": "active",
-      "statusChangedAt": "2026-11-10T14:28:06.130716Z",
-      "updatedAt": "2026-11-10T14:28:06.130716Z"
+      "statusChangedAt": "2026-12-02T16:32:20.647128Z",
+      "updatedAt": "2026-12-02T16:32:20.647128Z"
     }
   },
   "server": {
@@ -34,6 +34,6 @@
       "url": "https://github.com/bitrise-io/bitrise-mcp"
     },
     "title": "Bitrise",
-    "version": "2.10.0"
+    "version": "2.11.1"
   }
 }
