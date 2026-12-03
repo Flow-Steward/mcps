@@ -1,0 +1,25 @@
+revision: 1
+title: Revenue Scout
+summary: Find and review sales opportunities in public social conversations with evidence and reply drafts.
+description: Find and review sales prospects from public social conversations, inspect original posts and supporting evidence, and prepare reply drafts. Access follows the brands and permissions selected for the API key.
+category: sales
+website_url: https://revenuescout.ai/
+help_url: https://revenuescout.ai/product/agents
+keywords:
+  - social media lead discovery
+  - sales prospecting
+  - sales leads
+official:
+  vendor: Revenue Scout
+  evidence_url: https://revenuescout.ai/product/agents
+remotes:
+  - id: default
+    label: Revenue Scout API key
+    url: https://revenuescout.ai/api/mcp
+    allowed_hosts:
+      - revenuescout.ai
+    field_labels:
+      Authorization: "Authorization header (Bearer followed by your Revenue Scout API key)"
+    auth:
+      mode: headers
+      setup_url: https://revenuescout.ai/product/agents
