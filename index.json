@@ -1,6 +1,6 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-03.5d86e3f7",
+  "catalog_revision": "2026-12-03.41120cc7",
   "published_at": "2026-12-03T05:34:41Z",
   "category_labels": {
     "ai": "AI",
@@ -23362,6 +23362,89 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.flow-steward/revenue-scout",
+        "title": "Revenue Scout",
+        "description": "Find and review social media leads with original posts and prepared replies.",
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/akii-technologies/revenue-scout-plugins"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://revenuescout.ai/product/agents",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://revenuescout.ai/api/mcp",
+            "headers": [
+              {
+                "name": "Authorization",
+                "description": "Set this to Bearer followed by your scoped Revenue Scout API key.",
+                "isRequired": true,
+                "isSecret": true
+              }
+            ]
+          }
+        ],
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "revenue-scout",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "catalog": "io.github.flow-steward/revenue-scout",
+              "version": "1.1.0"
+            },
+            "title": "Revenue Scout",
+            "summary": "Find and review sales opportunities in public social conversations with evidence and reply drafts.",
+            "description": "Find and review sales prospects from public social conversations, inspect original posts and supporting evidence, and prepare reply drafts. Access follows the brands and permissions selected for the API key.",
+            "category": "sales",
+            "website_url": "https://revenuescout.ai/",
+            "help_url": "https://revenuescout.ai/product/agents",
+            "preview_note": "",
+            "keywords": [
+              "social media lead discovery",
+              "sales prospecting",
+              "sales leads"
+            ],
+            "official": {
+              "vendor": "Revenue Scout",
+              "evidence_url": "https://revenuescout.ai/product/agents"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/1e01f41245a7a308935e18f5318e1a4a8d867805/servers/revenue-scout/icon.png",
+              "sha256": "e5a82d4dff863ccfb9ed57404bae6b933228be35d6ea9ad7b3f41fcda114606a",
+              "bytes": 66996,
+              "mime_type": "image/png",
+              "size": "256x256"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Revenue Scout API key",
+                "url": "https://revenuescout.ai/api/mcp",
+                "allowed_hosts": [
+                  "revenuescout.ai"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "headers",
+                  "setup_url": "https://revenuescout.ai/product/agents"
+                },
+                "field_labels": {
+                  "Authorization": "Authorization header (Bearer followed by your Revenue Scout API key)"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/revenue-scout",
+            "added_at": "2026-12-02T14:30:38Z",
+            "updated_at": "2026-12-02T14:30:38Z"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/ringcentral-ringex-phone",
         "title": "RingCentral RingEX Phone",
         "description": "Review RingCentral call logs, voicemail, SMS, contacts, and presence, and send SMS from an AI assist",
@@ -29971,6 +30054,6 @@
     }
   ],
   "metadata": {
-    "count": 367
+    "count": 368
   }
 }
