@@ -1,0 +1,24 @@
+revision: 1
+source:
+  registry: com.mimikflow/mcp
+title: MimikFlow
+description: Work your hot sales leads from your AI assistant. See buying signals, post engagers and profile visitors, follow up on LinkedIn, email and WhatsApp, see who to call first, approve replies and track booked meetings.
+category: sales
+website_url: https://mimikflow.com
+help_url: https://mimikflow.com/features/mcp
+keywords: [AI SDR, lead generation, prospecting, outreach]
+official:
+  vendor: MimikFlow
+  evidence_url: https://mimikflow.com/features/mcp
+remotes:
+- id: default
+  label: MimikFlow
+  url: https://mimikflow.com/api/mcp
+  allowed_hosts:
+  - mimikflow.com
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    requested_scopes: []
+    authorization_parameters: {}
+    refresh_token_required: false
