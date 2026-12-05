@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-29T02:55:49.462945Z",
+      "publishedAt": "2026-12-04T14:35:12.519171Z",
       "status": "active",
-      "statusChangedAt": "2026-11-29T02:55:49.462945Z",
-      "updatedAt": "2026-11-29T02:55:49.462945Z"
+      "statusChangedAt": "2026-12-04T14:35:12.519171Z",
+      "updatedAt": "2026-12-04T14:35:12.519171Z"
     }
   },
   "server": {
@@ -62,7 +62,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "2.12.67"
+        "version": "2.12.69"
       }
     ],
     "remotes": [
@@ -72,11 +72,11 @@
       }
     ],
     "repository": {
-      "source": "github",
-      "url": "https://github.com/azmartone67/dchub-mcp-server"
+      "source": "gitlab",
+      "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
     },
     "title": "DC Hub: Data Center, Energy & Power Grid Intelligence",
-    "version": "2.12.67",
-    "websiteUrl": "https://dchub.cloud"
+    "version": "2.12.69",
+    "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
   }
 }
