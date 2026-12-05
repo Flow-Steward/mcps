@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-03T00:29:39.584188Z",
+      "publishedAt": "2026-12-05T00:21:07.708709Z",
       "status": "active",
-      "statusChangedAt": "2026-12-03T00:29:39.584188Z",
-      "updatedAt": "2026-12-03T00:29:39.584188Z"
+      "statusChangedAt": "2026-12-05T00:21:07.708709Z",
+      "updatedAt": "2026-12-05T00:21:07.708709Z"
     }
   },
   "server": {
@@ -34,7 +34,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "2.15.1"
+        "version": "2.15.3"
       }
     ],
     "remotes": [
@@ -47,6 +47,6 @@
       "source": "github",
       "url": "https://github.com/appwrite/mcp"
     },
-    "version": "2.15.1"
+    "version": "2.15.3"
   }
 }
