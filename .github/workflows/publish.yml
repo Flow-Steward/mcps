@@ -27,17 +27,36 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - name: Build index.json
-        run: python scripts/build_index.py
-      - name: Commit index.json when it changed
+      - name: Build and publish index.json from main
+        shell: bash
         run: |
-          git add index.json
-          if git diff --cached --quiet; then
-            echo "index.json is up to date."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Publish index"
-          git push
+
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin refs/heads/main
+            base=$(git rev-parse FETCH_HEAD)
+            git switch --detach "$base"
+            python -m pip install -r requirements.txt
+            python scripts/build_index.py
+
+            git add -- index.json
+            if git diff --cached --quiet -- index.json; then
+              echo "index.json is up to date."
+              exit 0
+            fi
+            git commit -m "Publish index"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+
+            # If main moved, regenerate against its newer catalog entries.
+            remote_head=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+            if [ "$remote_head" = "$base" ]; then
+              exit 1
+            fi
+            echo "main advanced during publication (attempt $attempt of 3)."
+          done
+
+          echo "::error::main kept advancing during index publication."
+          exit 1
