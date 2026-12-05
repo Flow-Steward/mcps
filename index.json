@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-03.41120cc7",
-  "published_at": "2026-12-03T05:34:41Z",
+  "catalog_revision": "2026-12-05.0fd40b0e",
+  "published_at": "2026-12-05T14:43:01Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -923,7 +923,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.15.1"
+            "version": "2.15.3"
           }
         ],
         "remotes": [
@@ -936,15 +936,15 @@
           "source": "github",
           "url": "https://github.com/appwrite/mcp"
         },
-        "version": "2.15.1",
+        "version": "2.15.3",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "appwrite",
-            "revision": 24,
+            "revision": 25,
             "status": "active",
             "source": {
               "registry": "io.github.appwrite/mcp",
-              "version": "2.15.1"
+              "version": "2.15.3"
             },
             "title": "Appwrite",
             "summary": "Manage Appwrite Cloud projects, databases, users, functions, storage, and messaging, and search the docs.",
@@ -1115,17 +1115,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/appwrite",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-03T05:34:41Z"
+            "updated_at": "2026-12-05T14:43:01Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-03T00:29:39.584188Z",
+          "publishedAt": "2026-12-05T00:21:07.708709Z",
           "status": "active",
-          "statusChangedAt": "2026-12-03T00:29:39.584188Z",
-          "updatedAt": "2026-12-03T00:29:39.584188Z"
+          "statusChangedAt": "2026-12-05T00:21:07.708709Z",
+          "updatedAt": "2026-12-05T00:21:07.708709Z"
         }
       }
     },
@@ -2283,16 +2283,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.192.0",
+        "version": "0.197.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 23,
+            "revision": 24,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.192.0"
+              "version": "0.197.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2333,17 +2333,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-03T05:34:41Z"
+            "updated_at": "2026-12-05T14:43:01Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-02T18:31:42.685582Z",
+          "publishedAt": "2026-12-04T17:33:27.379219Z",
           "status": "active",
-          "statusChangedAt": "2026-12-02T18:31:42.685582Z",
-          "updatedAt": "2026-12-02T18:31:42.685582Z"
+          "statusChangedAt": "2026-12-04T17:33:27.379219Z",
+          "updatedAt": "2026-12-04T17:33:27.379219Z"
         }
       }
     },
@@ -6619,11 +6619,11 @@
           },
           "io.github.flow-steward/catalog": {
             "id": "dchub",
-            "revision": 12,
+            "revision": 13,
             "status": "active",
             "source": {
               "registry": "cloud.dchub/mcp-server",
-              "version": "2.12.67"
+              "version": "2.12.69"
             },
             "title": "DC Hub",
             "summary": "DC Hub is the orchestration layer for data center and energy intelligence.",
@@ -6666,7 +6666,7 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/dchub",
             "added_at": "2026-11-07T14:21:09Z",
-            "updated_at": "2026-11-29T14:35:18Z"
+            "updated_at": "2026-12-05T14:43:01Z"
           }
         },
         "description": "Orchestration layer for data center and energy intelligence. execute_plan, DCPI, power grid, gas.",
@@ -6710,7 +6710,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.12.67"
+            "version": "2.12.69"
           }
         ],
         "remotes": [
@@ -6720,20 +6720,20 @@
           }
         ],
         "repository": {
-          "source": "github",
-          "url": "https://github.com/azmartone67/dchub-mcp-server"
+          "source": "gitlab",
+          "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
         },
         "title": "DC Hub: Data Center, Energy & Power Grid Intelligence",
-        "version": "2.12.67",
-        "websiteUrl": "https://dchub.cloud"
+        "version": "2.12.69",
+        "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-29T02:55:49.462945Z",
+          "publishedAt": "2026-12-04T14:35:12.519171Z",
           "status": "active",
-          "statusChangedAt": "2026-11-29T02:55:49.462945Z",
-          "updatedAt": "2026-11-29T02:55:49.462945Z"
+          "statusChangedAt": "2026-12-04T14:35:12.519171Z",
+          "updatedAt": "2026-12-04T14:35:12.519171Z"
         }
       }
     },
@@ -17851,6 +17851,87 @@
             "added_at": "2026-11-05T14:54:06Z",
             "updated_at": "2026-11-14T19:44:57Z"
           }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Supervise and steer your MimikFlow LinkedIn prospecting from your AI assistant.",
+        "name": "com.mimikflow/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mimikflow.com/api/mcp"
+          }
+        ],
+        "title": "MimikFlow",
+        "version": "1.0.0",
+        "websiteUrl": "https://mimikflow.com/fonctionnalites/mcp",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "mimikflow",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.mimikflow/mcp",
+              "version": "1.0.0"
+            },
+            "title": "MimikFlow",
+            "summary": "Work your hot sales leads from your AI assistant.",
+            "description": "Work your hot sales leads from your AI assistant. See buying signals, post engagers and profile visitors, follow up on LinkedIn, email and WhatsApp, see who to call first, approve replies and track booked meetings.",
+            "category": "sales",
+            "website_url": "https://mimikflow.com",
+            "help_url": "https://mimikflow.com/features/mcp",
+            "preview_note": "",
+            "keywords": [
+              "AI SDR",
+              "lead generation",
+              "prospecting",
+              "outreach"
+            ],
+            "official": {
+              "vendor": "MimikFlow",
+              "evidence_url": "https://mimikflow.com/features/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/96323f6c3cd64960af25f9e7ee10741c1ae5e493/servers/mimikflow/icon.png",
+              "sha256": "bbaac28f42c0635247f72945650c455569c3472555db463062b1f1bdf73df4d1",
+              "bytes": 14103,
+              "mime_type": "image/png",
+              "size": "400x400"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "MimikFlow",
+                "url": "https://mimikflow.com/api/mcp",
+                "allowed_hosts": [
+                  "mimikflow.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/mimikflow",
+            "added_at": "2026-12-04T17:44:48Z",
+            "updated_at": "2026-12-04T17:44:48Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-09-19T17:22:54.365005Z",
+          "status": "active",
+          "statusChangedAt": "2026-09-19T17:22:54.365005Z",
+          "updatedAt": "2026-09-19T17:22:54.365005Z"
         }
       }
     },
@@ -30054,6 +30135,6 @@
     }
   ],
   "metadata": {
-    "count": 368
+    "count": 369
   }
 }
