@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-11-24T17:49:54.73334Z",
+      "status": "active",
+      "statusChangedAt": "2026-11-24T17:49:54.73334Z",
+      "updatedAt": "2026-11-24T17:49:54.73334Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Marketing data for AI agents: ads, CRM, analytics. Existing customers use report.improvado.io",
+    "name": "io.improvado/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/tekliner/improvado-mcp"
+    },
+    "title": "Improvado",
+    "version": "1.1.0",
+    "websiteUrl": "https://improvado.io/docs-section-topic/improvado-mcp"
+  }
+}
