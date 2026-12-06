@@ -1,0 +1,25 @@
+revision: 1
+source:
+  registry: io.improvado/mcp
+title: Improvado MCP
+description: Query advertising, web analytics, and CRM data connected to an Improvado workspace. An Improvado account is required.
+category: marketing
+website_url: https://improvado.io
+help_url: https://improvado.io/docs-section-topic/improvado-mcp
+keywords:
+- marketing analytics
+- advertising
+- campaign reporting
+remotes:
+- id: default
+  label: Improvado MCP
+  url: https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/
+  allowed_hosts:
+  - ai.improvado.io
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    requested_scopes:
+    - mcp:customer
+    authorization_parameters: {}
+    refresh_token_required: false
