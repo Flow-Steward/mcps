@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-09-22T22:22:49.246207Z",
+      "publishedAt": "2026-12-05T23:36:48.81251Z",
       "status": "active",
-      "statusChangedAt": "2026-09-22T22:22:49.246207Z",
-      "updatedAt": "2026-09-22T22:22:49.246207Z"
+      "statusChangedAt": "2026-12-05T23:36:48.81251Z",
+      "updatedAt": "2026-12-05T23:36:48.81251Z"
     }
   },
   "server": {
@@ -26,11 +26,8 @@
         "url": "https://mcp.sumup.com/mcp"
       }
     ],
-    "repository": {
-      "source": "github",
-      "url": "https://github.com/sumup/sumup-mcp"
-    },
     "title": "SumUp MCP Server",
-    "version": "0.1.2"
+    "version": "0.1.3",
+    "websiteUrl": "https://developer.sumup.com/tools/llms/mcp-server/"
   }
 }
