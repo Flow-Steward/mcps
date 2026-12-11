@@ -1,6 +1,6 @@
 # Reviewed 2026-10-10: https://docs.fireflies.ai/getting-started/mcp-configuration
 # OAuth with Fireflies account; docs also show Authorization: Bearer <API key> (Settings > Developer Settings) as an alternative. Separate docs-search server at docs.fireflies.ai/mcp is a different product.
-revision: 2
+revision: 3
 source:
   registry: ai.fireflies/fireflies
 title: Fireflies

@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-04T14:35:12.519171Z",
+      "publishedAt": "2026-12-08T22:14:02.411038Z",
       "status": "active",
-      "statusChangedAt": "2026-12-04T14:35:12.519171Z",
-      "updatedAt": "2026-12-04T14:35:12.519171Z"
+      "statusChangedAt": "2026-12-08T22:14:02.411038Z",
+      "updatedAt": "2026-12-08T22:14:02.411038Z"
     }
   },
   "server": {
@@ -21,7 +21,7 @@
         "version": "1.0.0"
       }
     },
-    "description": "Orchestration layer for data center and energy intelligence. execute_plan, DCPI, power grid, gas.",
+    "description": "Data center and energy orchestration layer. execute_plan, Data Center Power Index (DCPI), grid, gas.",
     "icons": [
       {
         "mimeType": "image/png",
@@ -62,7 +62,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "2.12.69"
+        "version": "2.12.70"
       }
     ],
     "remotes": [
@@ -76,7 +76,7 @@
       "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
     },
     "title": "DC Hub: Data Center, Energy & Power Grid Intelligence",
-    "version": "2.12.69",
+    "version": "2.12.70",
     "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
   }
 }
