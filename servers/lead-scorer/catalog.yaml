@@ -1,0 +1,28 @@
+revision: 1
+source:
+  registry: io.github.nymphar-ai/lead-scorer
+title: Lead Scorer
+description: Monitor posts and comment threads on LinkedIn, X and Reddit, draft replies, and schedule approved LinkedIn posts.
+  Score prospects, plan the next meeting and track sales opportunities through closing in your connected Lead Scorer workspace.
+category: crm
+website_url: https://lead-scorer.com
+help_url: https://lead-scorer.com/docs/mcp
+keywords:
+- Social listening
+- LinkedIn publishing
+- Sales opportunities
+official:
+  vendor: NYMPHAR.AI
+  evidence_url: https://lead-scorer.com/docs/mcp
+remotes:
+- id: default
+  label: Lead Scorer
+  url: https://mcp.lead-scorer.com/mcp
+  allowed_hosts:
+  - mcp.lead-scorer.com
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    requested_scopes:
+    - leads:read
+    setup_url: https://lead-scorer.com/docs/mcp
