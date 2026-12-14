@@ -1,36 +1,36 @@
 {
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-12-14T09:01:06.414747Z",
+      "status": "active",
+      "statusChangedAt": "2026-12-14T09:01:06.414747Z",
+      "updatedAt": "2026-12-14T09:01:06.414747Z"
+    }
+  },
   "server": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Cross-border B2B debt collection: submit and track cases with local partners in 180 countries.",
     "name": "com.debitura/mcp-server",
-    "description": "Cross-border debt collection: submit and track cases handled by local partners in 183 countries.",
-    "repository": {
-      "url": "https://github.com/debitura/Debitura.MCP",
-      "source": "github"
-    },
-    "version": "1.0.0",
-    "websiteUrl": "https://www.debitura.com/integration/mcp-server",
     "remotes": [
       {
-        "type": "streamable-http",
-        "url": "https://mcp.debitura.com/mcp",
         "headers": [
           {
-            "description": "Your Debitura API key. Create one at https://app.debitura.com/CreditorApiKey",
-            "isRequired": true,
+            "description": "Optional. In Claude and Claude Code leave it out and sign in to Debitura when asked. In other clients use your API key from https://app.debitura.com/CreditorApiKey.",
             "isSecret": true,
             "name": "XApiKey"
           }
-        ]
+        ],
+        "type": "streamable-http",
+        "url": "https://mcp.debitura.com/mcp"
       }
-    ]
-  },
-  "_meta": {
-    "io.modelcontextprotocol.registry/official": {
-      "status": "active",
-      "statusChangedAt": "2026-06-23T08:36:20.838898Z",
-      "publishedAt": "2026-06-23T08:36:20.838898Z",
-      "updatedAt": "2026-06-23T08:36:20.838898Z",
-      "isLatest": true
-    }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/debitura/Debitura.MCP"
+    },
+    "title": "Debitura — Cross-Border Debt Collection",
+    "version": "1.1.0",
+    "websiteUrl": "https://www.debitura.com/integration/mcp-server"
   }
 }
