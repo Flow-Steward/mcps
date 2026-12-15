@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-05.0fd40b0e",
-  "published_at": "2026-12-05T14:43:01Z",
+  "catalog_revision": "2026-12-06.15c3abc7",
+  "published_at": "2026-12-06T07:08:11Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -13224,6 +13224,89 @@
           "publishedAt": "2026-08-05T16:59:33.589619Z",
           "updatedAt": "2026-08-05T16:59:33.589619Z",
           "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Marketing data for AI agents: ads, CRM, analytics. Existing customers use report.improvado.io",
+        "name": "io.improvado/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/"
+          }
+        ],
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/tekliner/improvado-mcp"
+        },
+        "title": "Improvado",
+        "version": "1.1.0",
+        "websiteUrl": "https://improvado.io/docs-section-topic/improvado-mcp",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "improvado",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "io.improvado/mcp",
+              "version": "1.1.0"
+            },
+            "title": "Improvado MCP",
+            "summary": "Query advertising, web analytics, and CRM data connected to an Improvado workspace.",
+            "description": "Query advertising, web analytics, and CRM data connected to an Improvado workspace. An Improvado account is required.",
+            "category": "marketing",
+            "website_url": "https://improvado.io",
+            "help_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+            "preview_note": "",
+            "keywords": [
+              "marketing analytics",
+              "advertising",
+              "campaign reporting"
+            ],
+            "official": null,
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/abf8a083bdf77b361855b72b3e332c3f765e3fb9/servers/improvado/icon.png",
+              "sha256": "fc21834d145eceef23f27d80f38d42fe19ab46b13280cbe9bf631a6aadd124c7",
+              "bytes": 692,
+              "mime_type": "image/png",
+              "size": "32x32"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Improvado MCP",
+                "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+                "allowed_hosts": [
+                  "ai.improvado.io"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [
+                    "mcp:customer"
+                  ],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/improvado",
+            "added_at": "2026-12-06T07:08:11Z",
+            "updated_at": "2026-12-06T07:08:11Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-11-24T17:49:54.73334Z",
+          "status": "active",
+          "statusChangedAt": "2026-11-24T17:49:54.73334Z",
+          "updatedAt": "2026-11-24T17:49:54.73334Z"
         }
       }
     },
@@ -30135,6 +30218,6 @@
     }
   ],
   "metadata": {
-    "count": 369
+    "count": 370
   }
 }
