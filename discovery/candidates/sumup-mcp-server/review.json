@@ -49,7 +49,7 @@
     "streamable_http_endpoints": [
       "https://mcp.sumup.com/mcp"
     ],
-    "version": "0.1.2",
+    "version": "0.1.3",
     "website_on_namespace_domain": false
   }
 }
