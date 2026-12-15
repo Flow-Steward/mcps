@@ -1,6 +1,6 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-14.2b9a078f",
+  "catalog_revision": "2026-12-14.91cf69c4",
   "published_at": "2026-12-14T23:21:21Z",
   "category_labels": {
     "ai": "AI",
@@ -15374,6 +15374,109 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Monitor posts and comments, schedule LinkedIn content, score leads and track deals through closing.",
+        "icons": [
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ],
+            "src": "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/main/plugins/lead-scorer-outreach/assets/logo.png"
+          },
+          {
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ],
+            "src": "https://lead-scorer.com/favicon.svg"
+          }
+        ],
+        "name": "io.github.nymphar-ai/lead-scorer",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.lead-scorer.com/mcp"
+          }
+        ],
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/nymphar-ai/lead-scorer-plugin"
+        },
+        "title": "Lead Scorer",
+        "version": "1.0.26",
+        "websiteUrl": "https://lead-scorer.com/mcp-server",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "lead-scorer",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "io.github.nymphar-ai/lead-scorer",
+              "version": "1.0.26"
+            },
+            "title": "Lead Scorer",
+            "summary": "Monitor posts and comment threads on LinkedIn, X and Reddit, draft replies, and schedule approved LinkedIn posts.",
+            "description": "Monitor posts and comment threads on LinkedIn, X and Reddit, draft replies, and schedule approved LinkedIn posts. Score prospects, plan the next meeting and track sales opportunities through closing in your connected Lead Scorer workspace.",
+            "category": "crm",
+            "website_url": "https://lead-scorer.com",
+            "help_url": "https://lead-scorer.com/docs/mcp",
+            "preview_note": "",
+            "keywords": [
+              "Social listening",
+              "LinkedIn publishing",
+              "Sales opportunities"
+            ],
+            "official": {
+              "vendor": "NYMPHAR.AI",
+              "evidence_url": "https://lead-scorer.com/docs/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/2350dc9ad54370e54e52f559ae0e009368a71b1e/servers/lead-scorer/icon.png",
+              "sha256": "b7507e14f89c776aec3e93393166a9788b709bb2407f7fa9ec902a67dd05d08a",
+              "bytes": 38538,
+              "mime_type": "image/png",
+              "size": "512x512"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Lead Scorer",
+                "url": "https://mcp.lead-scorer.com/mcp",
+                "allowed_hosts": [
+                  "mcp.lead-scorer.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [
+                    "leads:read"
+                  ],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false,
+                  "setup_url": "https://lead-scorer.com/docs/mcp"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/lead-scorer",
+            "added_at": "2026-12-11T19:47:13Z",
+            "updated_at": "2026-12-11T19:47:13Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-11T19:44:17.630025Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-11T19:44:17.630025Z",
+          "updatedAt": "2026-12-11T19:44:17.630025Z"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/leadconnector",
         "title": "LeadConnector",
         "description": "Connect HighLevel CRM contacts, conversations, opportunities, and supported workflows.",
@@ -30222,6 +30325,6 @@
     }
   ],
   "metadata": {
-    "count": 370
+    "count": 371
   }
 }
