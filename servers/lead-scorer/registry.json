@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-12-11T19:44:17.630025Z",
+      "status": "active",
+      "statusChangedAt": "2026-12-11T19:44:17.630025Z",
+      "updatedAt": "2026-12-11T19:44:17.630025Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Monitor posts and comments, schedule LinkedIn content, score leads and track deals through closing.",
+    "icons": [
+      {
+        "mimeType": "image/png",
+        "sizes": [
+          "512x512"
+        ],
+        "src": "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/main/plugins/lead-scorer-outreach/assets/logo.png"
+      },
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://lead-scorer.com/favicon.svg"
+      }
+    ],
+    "name": "io.github.nymphar-ai/lead-scorer",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.lead-scorer.com/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/nymphar-ai/lead-scorer-plugin"
+    },
+    "title": "Lead Scorer",
+    "version": "1.0.26",
+    "websiteUrl": "https://lead-scorer.com/mcp-server"
+  }
+}
