@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-16.fc6cc50d",
-  "published_at": "2026-12-16T01:33:36Z",
+  "catalog_revision": "2026-12-16.17fcfb11",
+  "published_at": "2026-12-16T03:12:54Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -12085,6 +12085,75 @@
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/hasdata",
             "added_at": "2026-11-05T14:54:06Z",
             "updated_at": "2026-11-14T19:26:32Z"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.healthvietnam/mcp",
+        "title": "Health Vietnam",
+        "description": "Zero-auth multilingual medical reference and 37 stateless clinical calculators over Streamable HTTP.",
+        "version": "1.0.0",
+        "websiteUrl": "https://healthvietnam.com",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://healthvietnam.com/mcp"
+          }
+        ],
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "health-vietnam",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "catalog": "com.healthvietnam/mcp",
+              "version": "1.0.0"
+            },
+            "title": "Health Vietnam",
+            "summary": "Search multilingual evidence-based medical guides and run 37 peer-reviewed stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4,…",
+            "description": "Search multilingual evidence-based medical guides and run 37 peer-reviewed stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c ADAG, lipids, PREVENT risk) across 8 languages. No authentication or API key required. Informational and educational reference only, not medical diagnosis.",
+            "category": "data",
+            "website_url": "https://healthvietnam.com",
+            "help_url": "https://healthvietnam.com/en/ai-agent",
+            "preview_note": "",
+            "keywords": [
+              "healthcare",
+              "medical-reference",
+              "clinical-calculators",
+              "nutrition",
+              "multilingual"
+            ],
+            "official": {
+              "vendor": "Health Vietnam",
+              "evidence_url": "https://healthvietnam.com/en/ai-agent"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/e1f59cfa7ee45c1aa52b2cdbb52841acf610f752/servers/health-vietnam/icon.png",
+              "sha256": "27774417950b5cc2e753d30dfa25cc7cc7f0482bf46dfe658186011e3a1b462a",
+              "bytes": 6625,
+              "mime_type": "image/png",
+              "size": "180x180"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Health Vietnam",
+                "url": "https://healthvietnam.com/mcp",
+                "allowed_hosts": [
+                  "healthvietnam.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "none"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/health-vietnam",
+            "added_at": "2026-12-16T03:12:54Z",
+            "updated_at": "2026-12-16T03:12:54Z"
           }
         }
       }
@@ -30325,6 +30394,6 @@
     }
   ],
   "metadata": {
-    "count": 371
+    "count": 372
   }
 }
