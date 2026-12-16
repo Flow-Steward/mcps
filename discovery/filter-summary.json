@@ -3,8 +3,8 @@
     "excluded_publisher": 2069,
     "existing_catalog": 35,
     "existing_extension": 9,
-    "out_of_scope_transport": 28007,
-    "vendor_endpoint_not_reviewed": 64312
+    "out_of_scope_transport": 28094,
+    "vendor_endpoint_not_reviewed": 64831
   },
   "policy": "reviewed_vendor_only",
   "proposed_count": 1
