@@ -1,0 +1,25 @@
+# Reviewed 2026-12-16: https://healthvietnam.com/en/ai-agent
+# Public Streamable HTTP MCP endpoint requiring no API key or signup. Informational and educational only, not diagnostic.
+revision: 1
+title: Health Vietnam
+description: "Search multilingual evidence-based medical guides and run 37 peer-reviewed stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c ADAG, lipids, PREVENT risk) across 8 languages. No authentication or API key required. Informational and educational reference only, not medical diagnosis."
+category: data
+website_url: https://healthvietnam.com
+help_url: https://healthvietnam.com/en/ai-agent
+official:
+  vendor: Health Vietnam
+  evidence_url: https://healthvietnam.com/en/ai-agent
+keywords:
+  - healthcare
+  - medical-reference
+  - clinical-calculators
+  - nutrition
+  - multilingual
+remotes:
+- id: default
+  label: Health Vietnam
+  url: https://healthvietnam.com/mcp
+  allowed_hosts:
+  - healthvietnam.com
+  auth:
+    mode: none
