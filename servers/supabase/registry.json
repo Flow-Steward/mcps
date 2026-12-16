@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-26T19:57:10.671147Z",
+      "publishedAt": "2026-12-16T10:45:14.911632Z",
       "status": "active",
-      "statusChangedAt": "2026-11-26T19:57:10.671147Z",
-      "updatedAt": "2026-11-26T19:57:10.671147Z"
+      "statusChangedAt": "2026-12-16T10:45:14.911632Z",
+      "updatedAt": "2026-12-16T10:45:14.911632Z"
     }
   },
   "server": {
@@ -107,7 +107,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "0.21.0"
+        "version": "0.22.0"
       }
     ],
     "remotes": [
@@ -122,7 +122,7 @@
       "url": "https://github.com/supabase/mcp"
     },
     "title": "Supabase",
-    "version": "0.21.0",
+    "version": "0.22.0",
     "websiteUrl": "https://supabase.com/mcp"
   }
 }
