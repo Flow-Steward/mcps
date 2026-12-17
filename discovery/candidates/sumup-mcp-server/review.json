@@ -42,14 +42,14 @@
       "Authorization"
     ],
     "endpoints_on_namespace_domain": false,
-    "has_icon": false,
+    "has_icon": true,
     "name": "io.github.sumup/mcp",
     "namespace": "github account",
     "status": "active",
     "streamable_http_endpoints": [
       "https://mcp.sumup.com/mcp"
     ],
-    "version": "0.1.3",
+    "version": "0.1.4",
     "website_on_namespace_domain": false
   }
 }
