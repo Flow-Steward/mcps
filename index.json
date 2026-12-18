@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-17.3051fd0d",
-  "published_at": "2026-12-17T11:56:38Z",
+  "catalog_revision": "2026-12-18.76ae9f28",
+  "published_at": "2026-12-18T11:37:54Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -2283,16 +2283,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.212.1",
+        "version": "0.214.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 28,
+            "revision": 29,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.212.1"
+              "version": "0.214.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2333,17 +2333,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-17T11:56:38Z"
+            "updated_at": "2026-12-18T11:37:54Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-16T17:13:54.744605Z",
+          "publishedAt": "2026-12-17T22:40:23.700158Z",
           "status": "active",
-          "statusChangedAt": "2026-12-16T17:13:54.744605Z",
-          "updatedAt": "2026-12-16T17:13:54.744605Z"
+          "statusChangedAt": "2026-12-17T22:40:23.700158Z",
+          "updatedAt": "2026-12-17T22:40:23.700158Z"
         }
       }
     },
@@ -6619,11 +6619,11 @@
           },
           "io.github.flow-steward/catalog": {
             "id": "dchub",
-            "revision": 16,
+            "revision": 17,
             "status": "active",
             "source": {
               "registry": "cloud.dchub/mcp-server",
-              "version": "2.12.72"
+              "version": "2.12.73"
             },
             "title": "DC Hub",
             "summary": "DC Hub is the orchestration layer for data center and energy intelligence.",
@@ -6666,7 +6666,7 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/dchub",
             "added_at": "2026-11-07T14:21:09Z",
-            "updated_at": "2026-12-16T16:21:34Z"
+            "updated_at": "2026-12-18T11:37:54Z"
           }
         },
         "description": "Data center and energy orchestration layer. execute_plan, Data Center Power Index (DCPI), grid, gas.",
@@ -6710,7 +6710,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.12.72"
+            "version": "2.12.73"
           }
         ],
         "remotes": [
@@ -6723,17 +6723,17 @@
           "source": "gitlab",
           "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
         },
-        "title": "DC Hub: Data Center, Energy & Power Grid Intelligence",
-        "version": "2.12.72",
+        "title": "DC Hub: Data Center, Colocation, Energy, Power Grid, Gas, Fiber & Site Selection Intelligence",
+        "version": "2.12.73",
         "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-16T08:40:58.8279Z",
+          "publishedAt": "2026-12-17T19:21:35.209386Z",
           "status": "active",
-          "statusChangedAt": "2026-12-16T08:40:58.8279Z",
-          "updatedAt": "2026-12-16T08:40:58.8279Z"
+          "statusChangedAt": "2026-12-17T19:21:35.209386Z",
+          "updatedAt": "2026-12-17T19:21:35.209386Z"
         }
       }
     },
@@ -7731,7 +7731,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.0.24"
+            "version": "2.0.25"
           }
         ],
         "remotes": [
@@ -7755,15 +7755,15 @@
           "source": "github",
           "url": "https://github.com/EduBase/MCP"
         },
-        "version": "2.0.24",
+        "version": "2.0.25",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "edubase",
-            "revision": 14,
+            "revision": 15,
             "status": "active",
             "source": {
               "registry": "io.github.EduBase/MCP",
-              "version": "2.0.24"
+              "version": "2.0.25"
             },
             "title": "EduBase",
             "summary": "Create and manage EduBase quizzes, exams, questions, users, and classes on the EduBase e-learning platform.",
@@ -7810,17 +7810,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/edubase",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-17T11:56:38Z"
+            "updated_at": "2026-12-18T11:37:54Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-16T22:54:10.041394Z",
+          "publishedAt": "2026-12-18T09:50:10.442737Z",
           "status": "active",
-          "statusChangedAt": "2026-12-16T22:54:10.041394Z",
-          "updatedAt": "2026-12-16T22:54:10.041394Z"
+          "statusChangedAt": "2026-12-18T09:50:10.442737Z",
+          "updatedAt": "2026-12-18T09:50:10.442737Z"
         }
       }
     },
@@ -22185,7 +22185,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "0.65.24"
+            "version": "0.65.30"
           }
         ],
         "remotes": [
@@ -22199,16 +22199,16 @@
           "url": "https://github.com/oborseth/Porkbun-MCP"
         },
         "title": "Porkbun (official)",
-        "version": "0.65.24",
+        "version": "0.65.30",
         "websiteUrl": "https://porkbun.com/mcp",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "porkbun",
-            "revision": 16,
+            "revision": 17,
             "status": "active",
             "source": {
               "registry": "com.porkbun/mcp",
-              "version": "0.65.24"
+              "version": "0.65.30"
             },
             "title": "Porkbun",
             "summary": "Check domain availability and pricing, register and renew domains, and manage DNS, nameservers, and forwarding.",
@@ -22252,17 +22252,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/porkbun",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-26T15:48:12Z"
+            "updated_at": "2026-12-18T11:37:54Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-24T18:32:31.346824Z",
+          "publishedAt": "2026-12-17T23:12:21.403714Z",
           "status": "active",
-          "statusChangedAt": "2026-11-24T18:32:31.346824Z",
-          "updatedAt": "2026-11-24T18:32:31.346824Z"
+          "statusChangedAt": "2026-12-17T23:12:21.403714Z",
+          "updatedAt": "2026-12-17T23:12:21.403714Z"
         }
       }
     },
