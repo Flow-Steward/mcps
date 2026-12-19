@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-12-05T13:18:17.925998Z",
+      "status": "active",
+      "statusChangedAt": "2026-12-05T13:18:17.925998Z",
+      "updatedAt": "2026-12-05T13:18:17.925998Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Discover onchain markets, compare routes, and prepare wallet-authorized transactions.",
+    "name": "com.bitpont/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.bitpont.com/api/v1/mcp"
+      }
+    ],
+    "title": "Bitpont",
+    "version": "1.36.0",
+    "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
+  }
+}
