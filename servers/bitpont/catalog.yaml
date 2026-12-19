@@ -1,0 +1,27 @@
+# Verified 2026-12-19 against https://www.bitpont.com/developers/agent-connections/
+# Public discovery worked without credentials. Transactions require wallet authorization.
+revision: 1
+source:
+  registry: com.bitpont/mcp
+title: Bitpont
+description: "Find token pairs, compare cross-chain bridge routes and request swap quotes. Check token addresses on each network before reviewing a route."
+category: finance
+website_url: https://www.bitpont.com
+help_url: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/
+preview_note: "Public discovery needs no API key or wallet. Require approval for bitpont_callTool and review its arguments. Transactions require wallet authorization."
+keywords:
+  - DeFi
+  - swaps
+  - bridges
+  - market data
+official:
+  vendor: Bitpont
+  evidence_url: https://www.bitpont.com/developers/agent-connections/
+remotes:
+  - id: default
+    label: Bitpont
+    url: https://www.bitpont.com/api/v1/mcp
+    allowed_hosts:
+      - www.bitpont.com
+    auth:
+      mode: none
