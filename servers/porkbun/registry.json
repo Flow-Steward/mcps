@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-17T23:12:21.403714Z",
+      "publishedAt": "2026-12-19T00:57:14.767158Z",
       "status": "active",
-      "statusChangedAt": "2026-12-17T23:12:21.403714Z",
-      "updatedAt": "2026-12-17T23:12:21.403714Z"
+      "statusChangedAt": "2026-12-19T00:57:14.767158Z",
+      "updatedAt": "2026-12-19T00:57:14.767158Z"
     }
   },
   "server": {
@@ -39,7 +39,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "0.65.30"
+        "version": "0.65.32"
       }
     ],
     "remotes": [
@@ -53,7 +53,7 @@
       "url": "https://github.com/oborseth/Porkbun-MCP"
     },
     "title": "Porkbun (official)",
-    "version": "0.65.30",
+    "version": "0.65.32",
     "websiteUrl": "https://porkbun.com/mcp"
   }
 }
