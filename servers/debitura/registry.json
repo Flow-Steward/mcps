@@ -2,15 +2,15 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-14T09:01:06.414747Z",
+      "publishedAt": "2026-12-19T20:41:15.669258Z",
       "status": "active",
-      "statusChangedAt": "2026-12-14T09:01:06.414747Z",
-      "updatedAt": "2026-12-14T09:01:06.414747Z"
+      "statusChangedAt": "2026-12-19T20:41:15.669258Z",
+      "updatedAt": "2026-12-19T20:41:15.669258Z"
     }
   },
   "server": {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-    "description": "Cross-border B2B debt collection: submit and track cases with local partners in 180 countries.",
+    "description": "Cross-border B2B debt collection in 180 countries: submit and track cases, handle tasks and quotes.",
     "name": "com.debitura/mcp-server",
     "remotes": [
       {
@@ -30,7 +30,7 @@
       "url": "https://github.com/debitura/Debitura.MCP"
     },
     "title": "Debitura — Cross-Border Debt Collection",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "websiteUrl": "https://www.debitura.com/integration/mcp-server"
   }
 }

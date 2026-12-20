@@ -1,6 +1,6 @@
 # Reviewed 2026-10-10: https://www.debitura.com/integration/mcp-server
 # Probe showed no auth challenge, but vendor docs require the XApiKey header (Bearer also reportedly accepted). Case submission asks for explicit confirmation.
-revision: 3
+revision: 4
 source:
   registry: com.debitura/mcp-server
 title: Debitura

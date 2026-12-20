@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-18T09:50:10.442737Z",
+      "publishedAt": "2026-12-19T22:59:16.138325Z",
       "status": "active",
-      "statusChangedAt": "2026-12-18T09:50:10.442737Z",
-      "updatedAt": "2026-12-18T09:50:10.442737Z"
+      "statusChangedAt": "2026-12-19T22:59:16.138325Z",
+      "updatedAt": "2026-12-19T22:59:16.138325Z"
     }
   },
   "server": {
@@ -36,7 +36,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "2.0.25"
+        "version": "2.1.1"
       }
     ],
     "remotes": [
@@ -60,6 +60,6 @@
       "source": "github",
       "url": "https://github.com/EduBase/MCP"
     },
-    "version": "2.0.25"
+    "version": "2.1.1"
   }
 }

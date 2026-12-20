@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-11-19T20:45:09.888185Z",
+      "publishedAt": "2026-12-19T03:34:29.398243Z",
       "status": "active",
-      "statusChangedAt": "2026-11-19T20:45:09.888185Z",
-      "updatedAt": "2026-11-19T20:45:09.888185Z"
+      "statusChangedAt": "2026-12-19T03:34:29.398243Z",
+      "updatedAt": "2026-12-19T03:34:29.398243Z"
     }
   },
   "server": {
@@ -17,7 +17,7 @@
         "sizes": [
           "any"
         ],
-        "src": "https://exa.ai/images/logo/exa-logomark-blue.svg"
+        "src": "https://exa.ai/icon.svg"
       },
       {
         "mimeType": "image/png",
@@ -39,7 +39,7 @@
       "url": "https://github.com/exa-labs/exa-mcp-server"
     },
     "title": "Exa",
-    "version": "3.5.1",
+    "version": "3.7.0",
     "websiteUrl": "https://exa.ai"
   }
 }
