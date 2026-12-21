@@ -1,0 +1,18 @@
+revision: 1
+source:
+  registry: marketing.b2binfluencer/b2b-influencers
+title: B2B Influencers
+description: Find B2B creators, newsletters and podcasts by topic and compare past sponsors and published sponsorship prices.
+category: marketing
+website_url: https://b2binfluencer.marketing/
+help_url: https://b2binfluencer.marketing/for-agents/
+official:
+  vendor: B2B Influencers
+  evidence_url: https://b2binfluencer.marketing/for-agents/
+remotes:
+  - id: default
+    label: B2B Influencers
+    url: https://b2binfluencer.marketing/mcp
+    allowed_hosts: [b2binfluencer.marketing]
+    auth:
+      mode: none
