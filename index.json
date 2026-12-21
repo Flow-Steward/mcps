@@ -1,6 +1,6 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-20.85c0c938",
+  "catalog_revision": "2026-12-20.78c6decf",
   "published_at": "2026-12-20T11:10:09Z",
   "category_labels": {
     "ai": "AI",
@@ -2420,6 +2420,83 @@
           "publishedAt": "2026-08-26T16:49:39.144137Z",
           "updatedAt": "2026-08-26T16:49:39.144137Z",
           "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Discover onchain markets, compare routes, and prepare wallet-authorized transactions.",
+        "name": "com.bitpont/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://www.bitpont.com/api/v1/mcp"
+          }
+        ],
+        "title": "Bitpont",
+        "version": "1.36.0",
+        "websiteUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "bitpont",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.bitpont/mcp",
+              "version": "1.36.0"
+            },
+            "title": "Bitpont",
+            "summary": "Find token pairs, compare cross-chain bridge routes and request swap quotes.",
+            "description": "Find token pairs, compare cross-chain bridge routes and request swap quotes. Check token addresses on each network before reviewing a route.",
+            "category": "finance",
+            "website_url": "https://www.bitpont.com",
+            "help_url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+            "preview_note": "Public discovery needs no API key or wallet. Require approval for bitpont_callTool and review its arguments. Transactions require wallet authorization.",
+            "keywords": [
+              "DeFi",
+              "swaps",
+              "bridges",
+              "market data"
+            ],
+            "official": {
+              "vendor": "Bitpont",
+              "evidence_url": "https://www.bitpont.com/developers/agent-connections/"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/d62260b36587eb9913eb2d755278e034e396a0bf/servers/bitpont/icon.png",
+              "sha256": "93c5daa239b0d014b6be7d0dcfc3976dfd1dc827ea1193d98e99fe57ac2210a7",
+              "bytes": 9239,
+              "mime_type": "image/png",
+              "size": "128x128"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Bitpont",
+                "url": "https://www.bitpont.com/api/v1/mcp",
+                "allowed_hosts": [
+                  "www.bitpont.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "none"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bitpont",
+            "added_at": "2026-12-19T13:37:28Z",
+            "updated_at": "2026-12-19T13:37:28Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-05T13:18:17.925998Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-05T13:18:17.925998Z",
+          "updatedAt": "2026-12-05T13:18:17.925998Z"
         }
       }
     },
@@ -30394,6 +30471,6 @@
     }
   ],
   "metadata": {
-    "count": 372
+    "count": 373
   }
 }
