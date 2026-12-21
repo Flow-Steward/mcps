@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-21.4b7da703",
-  "published_at": "2026-12-21T06:45:46Z",
+  "catalog_revision": "2026-12-21.f2844aef",
+  "published_at": "2026-12-21T13:20:31Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -16753,6 +16753,74 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.flow-steward/maestro-b2b-ad-library",
+        "title": "Maestro B2B Ad Library",
+        "description": "Search LinkedIn and Meta ads by advertiser or phrase and compare ad creative with landing pages.",
+        "version": "1.3.0",
+        "websiteUrl": "https://maestrogtm.com/b2b-ad-library/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://library.maestrogtm.com/mcp"
+          }
+        ],
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "maestro-b2b-ad-library",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "catalog": "io.github.flow-steward/maestro-b2b-ad-library",
+              "version": "1.3.0"
+            },
+            "title": "Maestro B2B Ad Library",
+            "summary": "Search LinkedIn and Meta ads by advertiser, keyword or offer.",
+            "description": "Search LinkedIn and Meta ads by advertiser, keyword or offer. Compare ad creative with captured landing pages and read video transcripts.",
+            "category": "marketing",
+            "website_url": "https://maestrogtm.com/b2b-ad-library/",
+            "help_url": "https://maestrogtm.com/b2b-ad-library/connect/",
+            "preview_note": "",
+            "keywords": [
+              "LinkedIn Ads",
+              "Meta Ads",
+              "ad research",
+              "landing pages"
+            ],
+            "official": {
+              "vendor": "Maestro",
+              "evidence_url": "https://maestrogtm.com/b2b-ad-library/connect/"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/f3f60f247b7027d5484733458b9e2cbfad2017ab/servers/maestro-b2b-ad-library/icon.png",
+              "sha256": "34c0b1740e084a8ea715de4bc36fc581444df6c0e0bdfd0eff645cad0c4edd15",
+              "bytes": 25322,
+              "mime_type": "image/png",
+              "size": "512x512"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Maestro B2B Ad Library",
+                "url": "https://library.maestrogtm.com/mcp",
+                "allowed_hosts": [
+                  "library.maestrogtm.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "none"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/maestro-b2b-ad-library",
+            "added_at": "2026-12-21T13:20:31Z",
+            "updated_at": "2026-12-21T13:20:31Z"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/magic-patterns",
         "title": "Magic Patterns",
         "description": "Pull Magic Patterns designs and their generated code into your project, and create or edit designs…",
@@ -30543,6 +30611,6 @@
     }
   ],
   "metadata": {
-    "count": 374
+    "count": 375
   }
 }
