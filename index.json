@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-20.78c6decf",
-  "published_at": "2026-12-20T11:10:09Z",
+  "catalog_revision": "2026-12-21.4b7da703",
+  "published_at": "2026-12-21T06:45:46Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -1873,6 +1873,78 @@
             "added_at": "2026-11-05T14:54:06Z",
             "updated_at": "2026-11-14T19:26:32Z"
           }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Search 2,588 B2B creators by topic and followers, and see which creators mention a brand.",
+        "name": "marketing.b2binfluencer/b2b-influencers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://b2binfluencer.marketing/mcp"
+          }
+        ],
+        "title": "B2B Influencers",
+        "version": "1.0.0",
+        "websiteUrl": "https://b2binfluencer.marketing/for-agents/",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "b2b-influencers",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "marketing.b2binfluencer/b2b-influencers",
+              "version": "1.0.0"
+            },
+            "title": "B2B Influencers",
+            "summary": "Find B2B creators, newsletters and podcasts by topic and compare past sponsors and published sponsorship prices.",
+            "description": "Find B2B creators, newsletters and podcasts by topic and compare past sponsors and published sponsorship prices.",
+            "category": "marketing",
+            "website_url": "https://b2binfluencer.marketing/",
+            "help_url": "https://b2binfluencer.marketing/for-agents/",
+            "preview_note": "",
+            "keywords": [],
+            "official": {
+              "vendor": "B2B Influencers",
+              "evidence_url": "https://b2binfluencer.marketing/for-agents/"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/9fd823237864f4d5561228b60cf3381712ce68e3/servers/b2b-influencers/icon.png",
+              "sha256": "408742c24254dda6f36c10e9e8bfc80ef9a0d796ff803694b0330d339ada37fa",
+              "bytes": 6001,
+              "mime_type": "image/png",
+              "size": "128x128"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "B2B Influencers",
+                "url": "https://b2binfluencer.marketing/mcp",
+                "allowed_hosts": [
+                  "b2binfluencer.marketing"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "none"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/b2b-influencers",
+            "added_at": "2026-12-21T06:45:46Z",
+            "updated_at": "2026-12-21T06:45:46Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-11-25T17:36:09.073647Z",
+          "status": "active",
+          "statusChangedAt": "2026-11-25T17:36:09.073647Z",
+          "updatedAt": "2026-11-25T17:36:09.073647Z"
         }
       }
     },
@@ -30471,6 +30543,6 @@
     }
   ],
   "metadata": {
-    "count": 373
+    "count": 374
   }
 }
