@@ -1,0 +1,17 @@
+revision: 1
+title: Maestro B2B Ad Library
+description: Search LinkedIn and Meta ads by advertiser, keyword or offer. Compare ad creative with captured landing pages and read video transcripts.
+category: marketing
+website_url: https://maestrogtm.com/b2b-ad-library/
+help_url: https://maestrogtm.com/b2b-ad-library/connect/
+keywords: [LinkedIn Ads, Meta Ads, ad research, landing pages]
+official:
+  vendor: Maestro
+  evidence_url: https://maestrogtm.com/b2b-ad-library/connect/
+remotes:
+  - id: default
+    label: Maestro B2B Ad Library
+    url: https://library.maestrogtm.com/mcp
+    allowed_hosts: [library.maestrogtm.com]
+    auth:
+      mode: none
