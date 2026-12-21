@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-18.76ae9f28",
-  "published_at": "2026-12-18T11:37:54Z",
+  "catalog_revision": "2026-12-20.85c0c938",
+  "published_at": "2026-12-20T11:10:09Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -2283,16 +2283,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.214.0",
+        "version": "0.215.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 29,
+            "revision": 30,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.214.0"
+              "version": "0.215.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2333,17 +2333,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-18T11:37:54Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-17T22:40:23.700158Z",
+          "publishedAt": "2026-12-18T15:49:11.887563Z",
           "status": "active",
-          "statusChangedAt": "2026-12-17T22:40:23.700158Z",
-          "updatedAt": "2026-12-17T22:40:23.700158Z"
+          "statusChangedAt": "2026-12-18T15:49:11.887563Z",
+          "updatedAt": "2026-12-18T15:49:11.887563Z"
         }
       }
     },
@@ -6740,7 +6740,7 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "description": "Cross-border B2B debt collection: submit and track cases with local partners in 180 countries.",
+        "description": "Cross-border B2B debt collection in 180 countries: submit and track cases, handle tasks and quotes.",
         "name": "com.debitura/mcp-server",
         "remotes": [
           {
@@ -6760,16 +6760,16 @@
           "url": "https://github.com/debitura/Debitura.MCP"
         },
         "title": "Debitura — Cross-Border Debt Collection",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "websiteUrl": "https://www.debitura.com/integration/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "debitura",
-            "revision": 3,
+            "revision": 4,
             "status": "active",
             "source": {
               "registry": "com.debitura/mcp-server",
-              "version": "1.1.0"
+              "version": "1.2.0"
             },
             "title": "Debitura",
             "summary": "Submit cross-border debt collection cases, check case status and payments, read partner messages, and preview pricing in Debitura.",
@@ -6810,17 +6810,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/debitura",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-14T23:21:21Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-14T09:01:06.414747Z",
+          "publishedAt": "2026-12-19T20:41:15.669258Z",
           "status": "active",
-          "statusChangedAt": "2026-12-14T09:01:06.414747Z",
-          "updatedAt": "2026-12-14T09:01:06.414747Z"
+          "statusChangedAt": "2026-12-19T20:41:15.669258Z",
+          "updatedAt": "2026-12-19T20:41:15.669258Z"
         }
       }
     },
@@ -7731,7 +7731,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.0.25"
+            "version": "2.1.1"
           }
         ],
         "remotes": [
@@ -7755,15 +7755,15 @@
           "source": "github",
           "url": "https://github.com/EduBase/MCP"
         },
-        "version": "2.0.25",
+        "version": "2.1.1",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "edubase",
-            "revision": 15,
+            "revision": 16,
             "status": "active",
             "source": {
               "registry": "io.github.EduBase/MCP",
-              "version": "2.0.25"
+              "version": "2.1.1"
             },
             "title": "EduBase",
             "summary": "Create and manage EduBase quizzes, exams, questions, users, and classes on the EduBase e-learning platform.",
@@ -7810,17 +7810,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/edubase",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-18T11:37:54Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-18T09:50:10.442737Z",
+          "publishedAt": "2026-12-19T22:59:16.138325Z",
           "status": "active",
-          "statusChangedAt": "2026-12-18T09:50:10.442737Z",
-          "updatedAt": "2026-12-18T09:50:10.442737Z"
+          "statusChangedAt": "2026-12-19T22:59:16.138325Z",
+          "updatedAt": "2026-12-19T22:59:16.138325Z"
         }
       }
     },
@@ -8372,7 +8372,7 @@
             "sizes": [
               "any"
             ],
-            "src": "https://exa.ai/images/logo/exa-logomark-blue.svg"
+            "src": "https://exa.ai/icon.svg"
           },
           {
             "mimeType": "image/png",
@@ -8394,16 +8394,16 @@
           "url": "https://github.com/exa-labs/exa-mcp-server"
         },
         "title": "Exa",
-        "version": "3.5.1",
+        "version": "3.7.0",
         "websiteUrl": "https://exa.ai",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "exa",
-            "revision": 3,
+            "revision": 4,
             "status": "active",
             "source": {
               "registry": "ai.exa/exa",
-              "version": "3.5.1"
+              "version": "3.7.0"
             },
             "title": "Exa",
             "summary": "Search the web, fetch page contents, and run research tasks with Exa's AI search engine.",
@@ -8447,17 +8447,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/exa",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-11-20T14:21:41Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-11-19T20:45:09.888185Z",
+          "publishedAt": "2026-12-19T03:34:29.398243Z",
           "status": "active",
-          "statusChangedAt": "2026-11-19T20:45:09.888185Z",
-          "updatedAt": "2026-11-19T20:45:09.888185Z"
+          "statusChangedAt": "2026-12-19T03:34:29.398243Z",
+          "updatedAt": "2026-12-19T03:34:29.398243Z"
         }
       }
     },
@@ -9622,7 +9622,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "1.21.0"
+            "version": "1.22.0"
           }
         ],
         "remotes": [
@@ -9636,16 +9636,16 @@
           "url": "https://github.com/fulcradynamics/fulcra-context-mcp"
         },
         "title": "Fulcra",
-        "version": "1.21.0",
+        "version": "1.22.0",
         "websiteUrl": "https://fulcradynamics.com",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "fulcra-context",
-            "revision": 12,
+            "revision": 13,
             "status": "active",
             "source": {
               "registry": "com.fulcradynamics/context",
-              "version": "1.21.0"
+              "version": "1.22.0"
             },
             "title": "Fulcra Context",
             "summary": "Read your personal health, workout, sleep, location, and calendar data collected in Fulcra Context.",
@@ -9691,17 +9691,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/fulcra-context",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-14T23:21:21Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-10T20:38:38.630676Z",
+          "publishedAt": "2026-12-19T00:01:56.359968Z",
           "status": "active",
-          "statusChangedAt": "2026-12-10T20:38:38.630676Z",
-          "updatedAt": "2026-12-10T20:38:38.630676Z"
+          "statusChangedAt": "2026-12-19T00:01:56.359968Z",
+          "updatedAt": "2026-12-19T00:01:56.359968Z"
         }
       }
     },
@@ -22185,7 +22185,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "0.65.30"
+            "version": "0.65.32"
           }
         ],
         "remotes": [
@@ -22199,16 +22199,16 @@
           "url": "https://github.com/oborseth/Porkbun-MCP"
         },
         "title": "Porkbun (official)",
-        "version": "0.65.30",
+        "version": "0.65.32",
         "websiteUrl": "https://porkbun.com/mcp",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "porkbun",
-            "revision": 17,
+            "revision": 18,
             "status": "active",
             "source": {
               "registry": "com.porkbun/mcp",
-              "version": "0.65.30"
+              "version": "0.65.32"
             },
             "title": "Porkbun",
             "summary": "Check domain availability and pricing, register and renew domains, and manage DNS, nameservers, and forwarding.",
@@ -22252,17 +22252,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/porkbun",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-18T11:37:54Z"
+            "updated_at": "2026-12-20T11:10:09Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-17T23:12:21.403714Z",
+          "publishedAt": "2026-12-19T00:57:14.767158Z",
           "status": "active",
-          "statusChangedAt": "2026-12-17T23:12:21.403714Z",
-          "updatedAt": "2026-12-17T23:12:21.403714Z"
+          "statusChangedAt": "2026-12-19T00:57:14.767158Z",
+          "updatedAt": "2026-12-19T00:57:14.767158Z"
         }
       }
     },
