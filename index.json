@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-21.f2844aef",
-  "published_at": "2026-12-21T13:20:31Z",
+  "catalog_revision": "2026-12-22.0d15698e",
+  "published_at": "2026-12-22T12:58:54Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -2355,16 +2355,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.215.0",
+        "version": "0.216.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 30,
+            "revision": 31,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.215.0"
+              "version": "0.216.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2405,17 +2405,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-20T11:10:09Z"
+            "updated_at": "2026-12-22T12:58:54Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-18T15:49:11.887563Z",
+          "publishedAt": "2026-12-21T15:59:16.230197Z",
           "status": "active",
-          "statusChangedAt": "2026-12-18T15:49:11.887563Z",
-          "updatedAt": "2026-12-18T15:49:11.887563Z"
+          "statusChangedAt": "2026-12-21T15:59:16.230197Z",
+          "updatedAt": "2026-12-21T15:59:16.230197Z"
         }
       }
     },
