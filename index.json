@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-23.3da676bd",
-  "published_at": "2026-12-23T12:42:38Z",
+  "catalog_revision": "2026-12-24.266350df",
+  "published_at": "2026-12-24T12:48:23Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -9771,7 +9771,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "1.22.0"
+            "version": "1.22.1"
           }
         ],
         "remotes": [
@@ -9785,16 +9785,16 @@
           "url": "https://github.com/fulcradynamics/fulcra-context-mcp"
         },
         "title": "Fulcra",
-        "version": "1.22.0",
+        "version": "1.22.1",
         "websiteUrl": "https://fulcradynamics.com",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "fulcra-context",
-            "revision": 13,
+            "revision": 14,
             "status": "active",
             "source": {
               "registry": "com.fulcradynamics/context",
-              "version": "1.22.0"
+              "version": "1.22.1"
             },
             "title": "Fulcra Context",
             "summary": "Read your personal health, workout, sleep, location, and calendar data collected in Fulcra Context.",
@@ -9840,17 +9840,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/fulcra-context",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-20T11:10:09Z"
+            "updated_at": "2026-12-24T12:48:23Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-19T00:01:56.359968Z",
+          "publishedAt": "2026-12-23T20:43:10.944023Z",
           "status": "active",
-          "statusChangedAt": "2026-12-19T00:01:56.359968Z",
-          "updatedAt": "2026-12-19T00:01:56.359968Z"
+          "statusChangedAt": "2026-12-23T20:43:10.944023Z",
+          "updatedAt": "2026-12-23T20:43:10.944023Z"
         }
       }
     },
@@ -26429,7 +26429,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "0.22.0"
+            "version": "0.23.0"
           }
         ],
         "remotes": [
@@ -26444,16 +26444,16 @@
           "url": "https://github.com/supabase/mcp"
         },
         "title": "Supabase",
-        "version": "0.22.0",
+        "version": "0.23.0",
         "websiteUrl": "https://supabase.com/mcp",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "supabase",
-            "revision": 12,
+            "revision": 13,
             "status": "active",
             "source": {
               "registry": "com.supabase/mcp",
-              "version": "0.22.0"
+              "version": "0.23.0"
             },
             "title": "Supabase",
             "summary": "Manage Supabase projects: query and change database tables, run migrations, read logs, and look up project settings.",
@@ -26512,17 +26512,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/supabase",
             "added_at": "2026-10-10T12:49:13Z",
-            "updated_at": "2026-12-16T16:21:34Z"
+            "updated_at": "2026-12-24T12:48:23Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-16T10:45:14.911632Z",
+          "publishedAt": "2026-12-23T13:21:00.129689Z",
           "status": "active",
-          "statusChangedAt": "2026-12-16T10:45:14.911632Z",
-          "updatedAt": "2026-12-16T10:45:14.911632Z"
+          "statusChangedAt": "2026-12-23T13:21:00.129689Z",
+          "updatedAt": "2026-12-23T13:21:00.129689Z"
         }
       }
     },
