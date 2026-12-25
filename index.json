@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-24.266350df",
-  "published_at": "2026-12-24T12:48:23Z",
+  "catalog_revision": "2026-12-25.c801039a",
+  "published_at": "2026-12-25T07:42:56Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -16821,6 +16821,88 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.flow-steward/magic-hour",
+        "title": "Magic Hour",
+        "description": "Create and edit video, images, and audio with your Magic Hour account.",
+        "version": "1.0.0",
+        "websiteUrl": "https://magichour.ai/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.magichour.ai/",
+            "headers": [
+              {
+                "name": "Authorization",
+                "description": "Enter Bearer followed by a space and your Magic Hour API key.",
+                "isRequired": true,
+                "isSecret": true
+              }
+            ]
+          }
+        ],
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "magic-hour",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "catalog": "io.github.flow-steward/magic-hour",
+              "version": "1.0.0"
+            },
+            "title": "Magic Hour",
+            "summary": "Create and edit video, images, and audio.",
+            "description": "Create and edit video, images, and audio. Turn text or images into video, swap faces, sync lips, translate videos, edit images, and generate voices.",
+            "category": "media",
+            "website_url": "https://magichour.ai",
+            "help_url": "https://magichour.ai/mcp",
+            "preview_note": "Generations use your Magic Hour account credits.",
+            "keywords": [
+              "Video generation",
+              "Image generation",
+              "Lip sync",
+              "Face swap",
+              "Video translation",
+              "Generative media"
+            ],
+            "official": {
+              "vendor": "Magic Hour",
+              "evidence_url": "https://magichour.ai/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/20faa965c40f779cbaca8806526a4d9db7c7563f/servers/magic-hour/icon.png",
+              "sha256": "3c8c1ff4787e5311d6688d303bb12b0881b10a3d453d8e0ef82dffe3c23b6bf2",
+              "bytes": 5346,
+              "mime_type": "image/png",
+              "size": "180x180"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Magic Hour API key",
+                "url": "https://mcp.magichour.ai/",
+                "allowed_hosts": [
+                  "mcp.magichour.ai"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "headers",
+                  "setup_url": "https://magichour.ai/developer?tab=api-keys"
+                },
+                "field_labels": {
+                  "Authorization": "Bearer and your Magic Hour API key"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/magic-hour",
+            "added_at": "2026-12-25T07:42:56Z",
+            "updated_at": "2026-12-25T07:42:56Z"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/magic-patterns",
         "title": "Magic Patterns",
         "description": "Pull Magic Patterns designs and their generated code into your project, and create or edit designs…",
@@ -30611,6 +30693,6 @@
     }
   ],
   "metadata": {
-    "count": 375
+    "count": 376
   }
 }
