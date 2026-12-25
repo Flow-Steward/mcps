@@ -1,0 +1,30 @@
+# Reviewed 2026-12-25: https://magichour.ai/mcp
+# Uses a server.json because the Registry record (io.github.magichourhq/magic-hour) declares no header.
+revision: 1
+title: Magic Hour
+description: Create and edit video, images, and audio. Turn text or images into video, swap faces, sync lips, translate videos, edit images, and generate voices.
+category: media
+website_url: https://magichour.ai
+help_url: https://magichour.ai/mcp
+preview_note: Generations use your Magic Hour account credits.
+keywords:
+- Video generation
+- Image generation
+- Lip sync
+- Face swap
+- Video translation
+- Generative media
+official:
+  vendor: Magic Hour
+  evidence_url: https://magichour.ai/mcp
+remotes:
+- id: default
+  label: Magic Hour API key
+  url: https://mcp.magichour.ai/
+  allowed_hosts:
+  - mcp.magichour.ai
+  field_labels:
+    Authorization: Bearer and your Magic Hour API key
+  auth:
+    mode: headers
+    setup_url: https://magichour.ai/developer?tab=api-keys
