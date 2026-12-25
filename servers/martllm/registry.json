@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-12-23T07:48:23.233412Z",
+      "status": "active",
+      "statusChangedAt": "2026-12-23T07:48:23.233412Z",
+      "updatedAt": "2026-12-23T07:48:23.233412Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Make videos, pictures and text from Claude or any agent. Sign in, no key. 600+ models, one balance.",
+    "icons": [
+      {
+        "mimeType": "image/svg+xml",
+        "sizes": [
+          "any"
+        ],
+        "src": "https://martllm.com/favicon.svg"
+      }
+    ],
+    "name": "com.martllm/mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.martllm.com/mcp/connect"
+      },
+      {
+        "headers": [
+          {
+            "description": "Your MartLLM API key, sent as a Bearer token. Create one at https://martllm.com/dashboard/keys",
+            "isRequired": true,
+            "name": "Authorization",
+            "value": "Bearer {api_key}",
+            "variables": {
+              "api_key": {
+                "description": "MartLLM API key (starts with ull_)",
+                "isRequired": true,
+                "isSecret": true,
+                "placeholder": "ull_..."
+              }
+            }
+          }
+        ],
+        "type": "streamable-http",
+        "url": "https://api.martllm.com/mcp"
+      },
+      {
+        "type": "streamable-http",
+        "url": "https://api.martllm.com/mcp/public"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/AL-Global-Org/martllm"
+    },
+    "title": "MartLLM",
+    "version": "1.2.0",
+    "websiteUrl": "https://martllm.com"
+  }
+}
