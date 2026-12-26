@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-25.c801039a",
-  "published_at": "2026-12-25T07:42:56Z",
+  "catalog_revision": "2026-12-25.b47def67",
+  "published_at": "2026-12-25T15:35:22Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -17346,6 +17346,142 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Make videos, pictures and text from Claude or any agent. Sign in, no key. 600+ models, one balance.",
+        "icons": [
+          {
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ],
+            "src": "https://martllm.com/favicon.svg"
+          }
+        ],
+        "name": "com.martllm/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.martllm.com/mcp/connect"
+          },
+          {
+            "headers": [
+              {
+                "description": "Your MartLLM API key, sent as a Bearer token. Create one at https://martllm.com/dashboard/keys",
+                "isRequired": true,
+                "name": "Authorization",
+                "value": "Bearer {api_key}",
+                "variables": {
+                  "api_key": {
+                    "description": "MartLLM API key (starts with ull_)",
+                    "isRequired": true,
+                    "isSecret": true,
+                    "placeholder": "ull_..."
+                  }
+                }
+              }
+            ],
+            "type": "streamable-http",
+            "url": "https://api.martllm.com/mcp"
+          },
+          {
+            "type": "streamable-http",
+            "url": "https://api.martllm.com/mcp/public"
+          }
+        ],
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/AL-Global-Org/martllm"
+        },
+        "title": "MartLLM",
+        "version": "1.2.0",
+        "websiteUrl": "https://martllm.com",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "martllm",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.martllm/mcp",
+              "version": "1.2.0"
+            },
+            "title": "MartLLM",
+            "summary": "Make videos, pictures, music and speech, and edit pictures, from one MartLLM account.",
+            "description": "Make videos, pictures, music and speech, and edit pictures, from one MartLLM account. Price a request before running it, start videos and wait for them, and get links to the finished files.",
+            "category": "media",
+            "website_url": "https://martllm.com",
+            "help_url": "https://martllm.com/docs/mcp",
+            "preview_note": "Generations spend your MartLLM balance. The quote tool prices a request without spending.",
+            "keywords": [
+              "Video generation",
+              "Image generation",
+              "Music generation",
+              "Text to speech",
+              "Generative media"
+            ],
+            "official": {
+              "vendor": "MartLLM",
+              "evidence_url": "https://martllm.com/docs/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/5e60e1710b143c57aa8e80c0bdfda0c423aa7531/servers/martllm/icon.png",
+              "sha256": "80a018ce81913dbefc1e51898b54f68d6c0d5ffc81fe404a6941f9eb9c2c1ee8",
+              "bytes": 3191,
+              "mime_type": "image/png",
+              "size": "180x180"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Sign in with MartLLM",
+                "url": "https://api.martllm.com/mcp/connect",
+                "allowed_hosts": [
+                  "api.martllm.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false,
+                  "setup_url": "https://martllm.com/docs/mcp"
+                }
+              },
+              {
+                "remote_id": "api-key",
+                "label": "MartLLM API key",
+                "url": "https://api.martllm.com/mcp",
+                "allowed_hosts": [
+                  "api.martllm.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "headers",
+                  "setup_url": "https://martllm.com/dashboard/keys"
+                },
+                "field_labels": {
+                  "Authorization": "MartLLM API key"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/martllm",
+            "added_at": "2026-12-25T15:35:22Z",
+            "updated_at": "2026-12-25T15:35:22Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-23T07:48:23.233412Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-23T07:48:23.233412Z",
+          "updatedAt": "2026-12-23T07:48:23.233412Z"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/mattermost",
         "title": "Mattermost",
         "description": "Search and read Mattermost messages, create posts and manage supported channel and team actions.",
@@ -30693,6 +30829,6 @@
     }
   ],
   "metadata": {
-    "count": 376
+    "count": 377
   }
 }
