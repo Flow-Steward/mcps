@@ -1,0 +1,40 @@
+# Reviewed 2026-12-25: https://martllm.com/docs/mcp names https://api.martllm.com/mcp/connect (sign-in, OAuth with dynamic client registration and PKCE) and https://api.martllm.com/mcp (an API key in the Authorization header).
+revision: 1
+source:
+  registry: com.martllm/mcp
+title: MartLLM
+description: Make videos, pictures, music and speech, and edit pictures, from one MartLLM account. Price
+  a request before running it, start videos and wait for them, and get links to the finished files.
+category: media
+website_url: https://martllm.com
+help_url: https://martllm.com/docs/mcp
+preview_note: Generations spend your MartLLM balance. The quote tool prices a request without spending.
+keywords:
+- Video generation
+- Image generation
+- Music generation
+- Text to speech
+- Generative media
+official:
+  vendor: MartLLM
+  evidence_url: https://martllm.com/docs/mcp
+remotes:
+- id: default
+  label: Sign in with MartLLM
+  url: https://api.martllm.com/mcp/connect
+  allowed_hosts:
+  - api.martllm.com
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    setup_url: https://martllm.com/docs/mcp
+- id: api-key
+  label: MartLLM API key
+  url: https://api.martllm.com/mcp
+  allowed_hosts:
+  - api.martllm.com
+  field_labels:
+    Authorization: MartLLM API key
+  auth:
+    mode: headers
+    setup_url: https://martllm.com/dashboard/keys
