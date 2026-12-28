@@ -1,0 +1,24 @@
+revision: 1
+source:
+  registry: com.sofia-post/sofia
+title: Sofia
+description: Draft, schedule and publish social posts for connected business accounts.
+category: marketing
+website_url: https://www.sofia-post.com/en/ai-agents
+help_url: https://docs.sofia-post.com/en/developers/mcp-clients
+preview_note: ""
+keywords: [Instagram, LinkedIn, Facebook]
+official:
+  vendor: Sofia
+  evidence_url: https://docs.sofia-post.com/en/developers/mcp-clients
+remotes:
+  - id: default
+    label: Sofia
+    url: https://mcp.sofia-post.com
+    allowed_hosts: [mcp.sofia-post.com]
+    auth:
+      mode: oauth2
+      client_registration: dcr
+      requested_scopes: []
+      authorization_parameters: {}
+      refresh_token_required: false
