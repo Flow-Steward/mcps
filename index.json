@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-25.b47def67",
-  "published_at": "2026-12-25T15:35:22Z",
+  "catalog_revision": "2026-12-28.22b171ae",
+  "published_at": "2026-12-28T00:22:20Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -26162,6 +26162,95 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Sofia writes, schedules and publishes social media posts on Instagram, Facebook, X and LinkedIn.",
+        "icons": [
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "144x144"
+            ],
+            "src": "https://www.sofia-post.com/images/logo-mark.png"
+          }
+        ],
+        "name": "com.sofia-post/sofia",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.sofia-post.com"
+          }
+        ],
+        "title": "Sofia",
+        "version": "0.1.1",
+        "websiteUrl": "https://www.sofia-post.com/en/ai-agents",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "sofia",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.sofia-post/sofia",
+              "version": "0.1.1"
+            },
+            "title": "Sofia",
+            "summary": "Draft, schedule and publish social posts for connected business accounts.",
+            "description": "Draft, schedule and publish social posts for connected business accounts.",
+            "category": "marketing",
+            "website_url": "https://www.sofia-post.com/en/ai-agents",
+            "help_url": "https://docs.sofia-post.com/en/developers/mcp-clients",
+            "preview_note": "",
+            "keywords": [
+              "Instagram",
+              "LinkedIn",
+              "Facebook"
+            ],
+            "official": {
+              "vendor": "Sofia",
+              "evidence_url": "https://docs.sofia-post.com/en/developers/mcp-clients"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/8d9793f169ab5b9f7965a7cae3b57bf7eaa8a6c3/servers/sofia/icon.png",
+              "sha256": "f90baa0b739ff0f049ad3e7fbc5bd60c1fdb7fce1443b39d82ad58c7c8de359d",
+              "bytes": 4629,
+              "mime_type": "image/png",
+              "size": "144x144"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Sofia",
+                "url": "https://mcp.sofia-post.com",
+                "allowed_hosts": [
+                  "mcp.sofia-post.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/sofia",
+            "added_at": "2026-12-28T00:22:20Z",
+            "updated_at": "2026-12-28T00:22:20Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-17T19:49:00.356567Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-17T19:49:00.356567Z",
+          "updatedAt": "2026-12-17T19:49:00.356567Z"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/spendesk",
         "title": "Spendesk",
         "description": "Read Spendesk expenses and use supported spend-management actions according to company permissions.",
@@ -30829,6 +30918,6 @@
     }
   ],
   "metadata": {
-    "count": 377
+    "count": 378
   }
 }
