@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-28.22b171ae",
-  "published_at": "2026-12-28T00:22:20Z",
+  "catalog_revision": "2026-12-28.28e3f768",
+  "published_at": "2026-12-28T14:53:06Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -2355,16 +2355,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.219.0",
+        "version": "0.220.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 32,
+            "revision": 33,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.219.0"
+              "version": "0.220.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2405,17 +2405,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-23T12:42:38Z"
+            "updated_at": "2026-12-28T14:53:06Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-22T18:01:06.449097Z",
+          "publishedAt": "2026-12-28T09:13:50.67147Z",
           "status": "active",
-          "statusChangedAt": "2026-12-22T18:01:06.449097Z",
-          "updatedAt": "2026-12-22T18:01:06.449097Z"
+          "statusChangedAt": "2026-12-28T09:13:50.67147Z",
+          "updatedAt": "2026-12-28T09:13:50.67147Z"
         }
       }
     },
@@ -7322,16 +7322,16 @@
           "url": "https://github.com/coinpaprika/dexpaprika-mcp"
         },
         "title": "DexPaprika",
-        "version": "2.14.0",
+        "version": "2.17.0",
         "websiteUrl": "https://docs.dexpaprika.com/ai-integration/hosted-mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "dexpaprika",
-            "revision": 7,
+            "revision": 8,
             "status": "active",
             "source": {
               "registry": "com.dexpaprika/dexpaprika",
-              "version": "2.14.0"
+              "version": "2.17.0"
             },
             "title": "DexPaprika",
             "summary": "Look up DEX pools, token prices, OHLCV data, and transactions across blockchain networks.",
@@ -7368,17 +7368,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/dexpaprika",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-14T23:21:21Z"
+            "updated_at": "2026-12-28T14:53:06Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-09T09:56:20.035003Z",
+          "publishedAt": "2026-12-28T14:18:43.066844Z",
           "status": "active",
-          "statusChangedAt": "2026-12-09T09:56:20.035003Z",
-          "updatedAt": "2026-12-09T09:56:20.035003Z"
+          "statusChangedAt": "2026-12-28T14:18:43.066844Z",
+          "updatedAt": "2026-12-28T14:18:43.066844Z"
         }
       }
     },
