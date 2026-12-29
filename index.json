@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-28.28e3f768",
-  "published_at": "2026-12-28T14:53:06Z",
+  "catalog_revision": "2026-12-28.c8ab260f",
+  "published_at": "2026-12-28T22:17:13Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -11505,6 +11505,125 @@
             "added_at": "2026-10-11T15:37:11Z",
             "updated_at": "2026-11-14T19:26:32Z"
           }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Review management: read Google reviews, draft replies, send review requests, check AI Reputation.",
+        "icons": [
+          {
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ],
+            "src": "https://www.grades.com/icon.svg"
+          },
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "48x48"
+            ],
+            "src": "https://www.grades.com/icon-48.png"
+          },
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "96x96"
+            ],
+            "src": "https://www.grades.com/icon-96.png"
+          },
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "192x192"
+            ],
+            "src": "https://www.grades.com/icon-192.png"
+          },
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ],
+            "src": "https://www.grades.com/icon-512.png"
+          }
+        ],
+        "name": "com.grades/review-management",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.grades.com/mcp"
+          }
+        ],
+        "title": "Grades.com: Review Management",
+        "version": "0.132.0",
+        "websiteUrl": "https://www.grades.com/product/reviews-mcp",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "grades",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.grades/review-management",
+              "version": "0.132.0"
+            },
+            "title": "Grades.com",
+            "summary": "Read and search a business's reviews from Google, Facebook and other review sites across every location, draft replies, send review requests and see what AI as…",
+            "description": "Read and search a business's reviews from Google, Facebook and other review sites across every location, draft replies, send review requests and see what AI assistants say about the business. Posting a reply or sending a review request shows a preview and runs only after the user confirms. Needs a Grades.com account (paid plans, 14-day free trial).",
+            "category": "marketing",
+            "website_url": "https://www.grades.com/product/reviews-mcp",
+            "help_url": "https://www.grades.com/developers/mcp",
+            "preview_note": "",
+            "keywords": [
+              "Reviews",
+              "Review management",
+              "Reputation management",
+              "Google reviews",
+              "Review requests"
+            ],
+            "official": {
+              "vendor": "Grades.com",
+              "evidence_url": "https://www.grades.com/developers/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/03b4ac15d4c05757acaa8816f625a30b74e2ec51/servers/grades/icon.png",
+              "sha256": "0d9fc37f2aca46af1f17242b7de2d33dcbcea53b1c8c1bc015b57376fcfbac44",
+              "bytes": 6844,
+              "mime_type": "image/png",
+              "size": "192x192"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Grades.com",
+                "url": "https://mcp.grades.com/mcp",
+                "allowed_hosts": [
+                  "mcp.grades.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/grades",
+            "added_at": "2026-12-28T22:17:11Z",
+            "updated_at": "2026-12-28T22:17:13Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-27T02:56:45.652449Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-27T02:56:45.652449Z",
+          "updatedAt": "2026-12-27T02:56:45.652449Z"
         }
       }
     },
@@ -30918,6 +31037,6 @@
     }
   ],
   "metadata": {
-    "count": 378
+    "count": 379
   }
 }
