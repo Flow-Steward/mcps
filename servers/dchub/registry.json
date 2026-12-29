@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-17T19:21:35.209386Z",
+      "publishedAt": "2026-12-29T12:20:00.717354Z",
       "status": "active",
-      "statusChangedAt": "2026-12-17T19:21:35.209386Z",
-      "updatedAt": "2026-12-17T19:21:35.209386Z"
+      "statusChangedAt": "2026-12-29T12:20:00.717354Z",
+      "updatedAt": "2026-12-29T12:20:00.717354Z"
     }
   },
   "server": {
@@ -62,7 +62,7 @@
         "transport": {
           "type": "stdio"
         },
-        "version": "2.12.73"
+        "version": "2.12.75"
       }
     ],
     "remotes": [
@@ -76,7 +76,7 @@
       "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
     },
     "title": "DC Hub: Data Center, Colocation, Energy, Power Grid, Gas, Fiber & Site Selection Intelligence",
-    "version": "2.12.73",
+    "version": "2.12.75",
     "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
   }
 }
