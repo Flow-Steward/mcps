@@ -1,0 +1,24 @@
+revision: 1
+source:
+  registry: com.grades/review-management
+title: Grades.com
+description: "Read and search a business's reviews from Google, Facebook and other review sites across every location, draft replies, send review requests and see what AI assistants say about the business. Posting a reply or sending a review request shows a preview and runs only after the user confirms. Needs a Grades.com account (paid plans, 14-day free trial)."
+category: marketing
+website_url: https://www.grades.com/product/reviews-mcp
+help_url: https://www.grades.com/developers/mcp
+preview_note: ""
+keywords: [Reviews, Review management, Reputation management, Google reviews, Review requests]
+official:
+  vendor: Grades.com
+  evidence_url: https://www.grades.com/developers/mcp
+remotes:
+  - id: default
+    label: Grades.com
+    url: https://mcp.grades.com/mcp
+    allowed_hosts: [mcp.grades.com]
+    auth:
+      mode: oauth2
+      client_registration: dcr
+      requested_scopes: []
+      authorization_parameters: {}
+      refresh_token_required: false
