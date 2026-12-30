@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "isLatest": true,
+      "publishedAt": "2026-12-14T12:32:19.974906Z",
+      "status": "active",
+      "statusChangedAt": "2026-12-14T12:32:19.974906Z",
+      "updatedAt": "2026-12-14T12:32:19.974906Z"
+    }
+  },
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels.",
+    "name": "com.transcriptfetch/youtube-transcripts",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://transcriptfetch.com/mcp"
+      }
+    ],
+    "repository": {
+      "source": "github",
+      "url": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp"
+    },
+    "title": "TranscriptFetch",
+    "version": "1.2.4",
+    "websiteUrl": "https://transcriptfetch.com"
+  }
+}
