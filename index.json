@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-29.94f3810c",
-  "published_at": "2026-12-29T14:01:02Z",
+  "catalog_revision": "2026-12-30.1a4cce80",
+  "published_at": "2026-12-30T13:10:42Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -324,6 +324,118 @@
           "status": "active",
           "statusChangedAt": "2026-05-08T19:18:18.585221Z",
           "updatedAt": "2026-05-08T19:18:18.585221Z"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "Find software that no tech giant owns: 5,600 alternatives, with a source for every fact.",
+        "icons": [
+          {
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ],
+            "src": "https://altworthy.com/icon-512.png"
+          },
+          {
+            "mimeType": "image/svg+xml",
+            "sizes": [
+              "any"
+            ],
+            "src": "https://altworthy.com/icon.svg"
+          }
+        ],
+        "name": "com.altworthy/directory",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://altworthy.com/mcp"
+          }
+        ],
+        "title": "Altworthy",
+        "version": "1.0.0",
+        "websiteUrl": "https://altworthy.com/agents",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "altworthy",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.altworthy/directory",
+              "version": "1.0.0"
+            },
+            "title": "Altworthy",
+            "summary": "Find alternatives to Big Tech apps and check who owns them.",
+            "description": "Find alternatives to Big Tech apps and check who owns them. Compare up to four products with dated sources for ownership, pricing and licensing. Ten lookup tools work without an account, with a daily limit of 1,000 products returned per person or address. Sign in to submit a product, suggest a correction or check the status of a submission.",
+            "category": "data",
+            "website_url": "https://altworthy.com",
+            "help_url": "https://altworthy.com/agents",
+            "preview_note": "",
+            "keywords": [
+              "software alternatives",
+              "Big Tech",
+              "product comparison",
+              "company ownership"
+            ],
+            "official": {
+              "vendor": "Altworthy",
+              "evidence_url": "https://altworthy.com/agents"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/c2fb12a6f7ed43481dd11d9a367c65a8f24fa229/servers/altworthy/icon.png",
+              "sha256": "a59b75e2f0e7b3f2d0efb9c45b67fc187475daf2eabf95fd054981ff6edac955",
+              "bytes": 942,
+              "mime_type": "image/png",
+              "size": "128x128"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "Look up alternatives without signing in",
+                "url": "https://altworthy.com/mcp",
+                "allowed_hosts": [
+                  "altworthy.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "none"
+                }
+              },
+              {
+                "remote_id": "contributions",
+                "label": "Sign in to contribute to Altworthy",
+                "url": "https://altworthy.com/mcp",
+                "allowed_hosts": [
+                  "altworthy.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [
+                    "add"
+                  ],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false,
+                  "setup_url": "https://altworthy.com/agents"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/altworthy",
+            "added_at": "2026-12-29T22:09:27Z",
+            "updated_at": "2026-12-29T22:09:27Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-28T16:42:57.10105Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-28T16:42:57.10105Z",
+          "updatedAt": "2026-12-28T16:42:57.10105Z"
         }
       }
     },
@@ -2355,16 +2467,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.223.0",
+        "version": "0.224.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 34,
+            "revision": 35,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.223.0"
+              "version": "0.224.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2405,17 +2517,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-29T14:01:02Z"
+            "updated_at": "2026-12-30T13:10:42Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-28T19:43:32.971114Z",
+          "publishedAt": "2026-12-29T15:42:44.243015Z",
           "status": "active",
-          "statusChangedAt": "2026-12-28T19:43:32.971114Z",
-          "updatedAt": "2026-12-28T19:43:32.971114Z"
+          "statusChangedAt": "2026-12-29T15:42:44.243015Z",
+          "updatedAt": "2026-12-29T15:42:44.243015Z"
         }
       }
     },
@@ -9771,7 +9883,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "1.22.1"
+            "version": "1.22.2"
           }
         ],
         "remotes": [
@@ -9785,16 +9897,16 @@
           "url": "https://github.com/fulcradynamics/fulcra-context-mcp"
         },
         "title": "Fulcra",
-        "version": "1.22.1",
+        "version": "1.22.2",
         "websiteUrl": "https://fulcradynamics.com",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "fulcra-context",
-            "revision": 14,
+            "revision": 15,
             "status": "active",
             "source": {
               "registry": "com.fulcradynamics/context",
-              "version": "1.22.1"
+              "version": "1.22.2"
             },
             "title": "Fulcra Context",
             "summary": "Read your personal health, workout, sleep, location, and calendar data collected in Fulcra Context.",
@@ -9840,17 +9952,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/fulcra-context",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-24T12:48:23Z"
+            "updated_at": "2026-12-30T13:10:42Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-23T20:43:10.944023Z",
+          "publishedAt": "2026-12-29T19:50:18.521652Z",
           "status": "active",
-          "statusChangedAt": "2026-12-23T20:43:10.944023Z",
-          "updatedAt": "2026-12-23T20:43:10.944023Z"
+          "statusChangedAt": "2026-12-29T19:50:18.521652Z",
+          "updatedAt": "2026-12-29T19:50:18.521652Z"
         }
       }
     },
@@ -31037,6 +31149,6 @@
     }
   ],
   "metadata": {
-    "count": 379
+    "count": 380
   }
 }
