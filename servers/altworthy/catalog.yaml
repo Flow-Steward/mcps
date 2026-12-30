@@ -1,0 +1,39 @@
+# https://altworthy.com/agents documents the public endpoint and optional sign-in.
+revision: 1
+source:
+  registry: com.altworthy/directory
+title: Altworthy
+description: Find alternatives to Big Tech apps and check who owns them. Compare up to four products with dated
+  sources for ownership, pricing and licensing. Ten lookup tools work without an account, with a daily limit
+  of 1,000 products returned per person or address. Sign in to submit a product, suggest a correction or check
+  the status of a submission.
+category: data
+website_url: https://altworthy.com
+help_url: https://altworthy.com/agents
+keywords:
+- software alternatives
+- Big Tech
+- product comparison
+- company ownership
+official:
+  vendor: Altworthy
+  evidence_url: https://altworthy.com/agents
+remotes:
+- id: default
+  label: Look up alternatives without signing in
+  url: https://altworthy.com/mcp
+  allowed_hosts:
+  - altworthy.com
+  auth:
+    mode: none
+- id: contributions
+  label: Sign in to contribute to Altworthy
+  url: https://altworthy.com/mcp
+  allowed_hosts:
+  - altworthy.com
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    requested_scopes:
+    - add
+    setup_url: https://altworthy.com/agents
