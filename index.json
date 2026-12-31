@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-30.1a4cce80",
-  "published_at": "2026-12-30T13:10:42Z",
+  "catalog_revision": "2026-12-30.985026cc",
+  "published_at": "2026-12-30T15:37:31Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -28497,6 +28497,94 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "description": "One transcript API for YouTube, TikTok and Instagram, from one video to whole channels.",
+        "name": "com.transcriptfetch/youtube-transcripts",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://transcriptfetch.com/mcp"
+          }
+        ],
+        "repository": {
+          "source": "github",
+          "url": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp"
+        },
+        "title": "TranscriptFetch",
+        "version": "1.2.4",
+        "websiteUrl": "https://transcriptfetch.com",
+        "_meta": {
+          "io.github.flow-steward/catalog": {
+            "id": "transcriptfetch",
+            "revision": 1,
+            "status": "active",
+            "source": {
+              "registry": "com.transcriptfetch/youtube-transcripts",
+              "version": "1.2.4"
+            },
+            "title": "TranscriptFetch",
+            "summary": "Get transcripts of YouTube, TikTok and Instagram videos as text with timestamps, search videos, and list the videos of a channel or playlist.",
+            "description": "Get transcripts of YouTube, TikTok and Instagram videos as text with timestamps, search videos, and list the videos of a channel or playlist. Paid, with free credits at sign-up.",
+            "category": "media",
+            "website_url": "https://transcriptfetch.com",
+            "help_url": "https://transcriptfetch.com/docs/mcp",
+            "preview_note": "",
+            "keywords": [
+              "transcript",
+              "subtitles",
+              "captions",
+              "YouTube",
+              "TikTok",
+              "Instagram"
+            ],
+            "official": {
+              "vendor": "TranscriptFetch",
+              "evidence_url": "https://transcriptfetch.com/docs/mcp"
+            },
+            "icon": {
+              "url": "https://raw.githubusercontent.com/Flow-Steward/mcps/afeab188e578ad2ca4bfd57b13742e7212ad732c/servers/transcriptfetch/icon.png",
+              "sha256": "ba8d6a60590dcd72bb67c7721fc1eb1fdac76c8d8000911b376748422a4a0906",
+              "bytes": 2571,
+              "mime_type": "image/png",
+              "size": "192x192"
+            },
+            "remotes": [
+              {
+                "remote_id": "default",
+                "label": "TranscriptFetch",
+                "url": "https://transcriptfetch.com/mcp",
+                "allowed_hosts": [
+                  "transcriptfetch.com"
+                ],
+                "user_defined_host": false,
+                "auth": {
+                  "mode": "oauth2",
+                  "client_registration": "dcr",
+                  "requested_scopes": [],
+                  "authorization_parameters": {},
+                  "refresh_token_required": false,
+                  "setup_url": "https://transcriptfetch.com/docs/mcp"
+                }
+              }
+            ],
+            "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/transcriptfetch",
+            "added_at": "2026-12-30T15:37:31Z",
+            "updated_at": "2026-12-30T15:37:31Z"
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "isLatest": true,
+          "publishedAt": "2026-12-14T12:32:19.974906Z",
+          "status": "active",
+          "statusChangedAt": "2026-12-14T12:32:19.974906Z",
+          "updatedAt": "2026-12-14T12:32:19.974906Z"
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "io.github.flow-steward/trello",
         "title": "Trello",
         "description": "Read and update Trello boards, lists, cards and checklists in an authorized workspace.",
@@ -31149,6 +31237,6 @@
     }
   ],
   "metadata": {
-    "count": 380
+    "count": 381
   }
 }
