@@ -2,10 +2,10 @@
   "_meta": {
     "io.modelcontextprotocol.registry/official": {
       "isLatest": true,
-      "publishedAt": "2026-12-29T15:42:44.243015Z",
+      "publishedAt": "2026-12-31T09:25:00.983418Z",
       "status": "active",
-      "statusChangedAt": "2026-12-29T15:42:44.243015Z",
-      "updatedAt": "2026-12-29T15:42:44.243015Z"
+      "statusChangedAt": "2026-12-31T09:25:00.983418Z",
+      "updatedAt": "2026-12-31T09:25:00.983418Z"
     }
   },
   "server": {
@@ -46,7 +46,7 @@
       "url": "https://github.com/messagebird/bird-ai"
     },
     "title": "Bird",
-    "version": "0.224.0",
+    "version": "0.227.0",
     "websiteUrl": "https://bird.com/docs/ai/mcp-server"
   }
 }
