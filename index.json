@@ -1,7 +1,7 @@
 {
   "schema_version": "mcp_server_catalog/v1",
-  "catalog_revision": "2026-12-30.985026cc",
-  "published_at": "2026-12-30T15:37:31Z",
+  "catalog_revision": "2026-12-31.5ace93fc",
+  "published_at": "2026-12-31T13:30:10Z",
   "category_labels": {
     "ai": "AI",
     "cms": "CMS",
@@ -1035,7 +1035,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "3.2.1"
+            "version": "3.2.11"
           }
         ],
         "remotes": [
@@ -1048,15 +1048,15 @@
           "source": "github",
           "url": "https://github.com/appwrite/mcp"
         },
-        "version": "3.2.1",
+        "version": "3.2.11",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "appwrite",
-            "revision": 28,
+            "revision": 29,
             "status": "active",
             "source": {
               "registry": "io.github.appwrite/mcp",
-              "version": "3.2.1"
+              "version": "3.2.11"
             },
             "title": "Appwrite",
             "summary": "Manage Appwrite Cloud projects, databases, users, functions, storage, and messaging, and search the docs.",
@@ -1227,17 +1227,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/appwrite",
             "added_at": "2026-10-11T15:37:11Z",
-            "updated_at": "2026-12-17T11:56:38Z"
+            "updated_at": "2026-12-31T13:30:10Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-16T22:58:59.025547Z",
+          "publishedAt": "2026-12-30T14:46:32.986028Z",
           "status": "active",
-          "statusChangedAt": "2026-12-16T22:58:59.025547Z",
-          "updatedAt": "2026-12-16T22:58:59.025547Z"
+          "statusChangedAt": "2026-12-30T14:46:32.986028Z",
+          "updatedAt": "2026-12-30T14:46:32.986028Z"
         }
       }
     },
@@ -2467,16 +2467,16 @@
           "url": "https://github.com/messagebird/bird-ai"
         },
         "title": "Bird",
-        "version": "0.224.0",
+        "version": "0.227.0",
         "websiteUrl": "https://bird.com/docs/ai/mcp-server",
         "_meta": {
           "io.github.flow-steward/catalog": {
             "id": "bird",
-            "revision": 35,
+            "revision": 36,
             "status": "active",
             "source": {
               "registry": "com.bird/mcp",
-              "version": "0.224.0"
+              "version": "0.227.0"
             },
             "title": "Bird",
             "summary": "Use Bird messaging and customer-platform tools from its official hosted MCP server.",
@@ -2517,17 +2517,17 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/bird",
             "added_at": "2026-10-29T05:53:42Z",
-            "updated_at": "2026-12-30T13:10:42Z"
+            "updated_at": "2026-12-31T13:30:10Z"
           }
         }
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-29T15:42:44.243015Z",
+          "publishedAt": "2026-12-31T09:25:00.983418Z",
           "status": "active",
-          "statusChangedAt": "2026-12-29T15:42:44.243015Z",
-          "updatedAt": "2026-12-29T15:42:44.243015Z"
+          "statusChangedAt": "2026-12-31T09:25:00.983418Z",
+          "updatedAt": "2026-12-31T09:25:00.983418Z"
         }
       }
     },
@@ -6880,11 +6880,11 @@
           },
           "io.github.flow-steward/catalog": {
             "id": "dchub",
-            "revision": 18,
+            "revision": 19,
             "status": "active",
             "source": {
               "registry": "cloud.dchub/mcp-server",
-              "version": "2.12.75"
+              "version": "2.12.76"
             },
             "title": "DC Hub",
             "summary": "DC Hub is the orchestration layer for data center and energy intelligence.",
@@ -6927,7 +6927,7 @@
             ],
             "entry_url": "https://github.com/Flow-Steward/mcps/tree/main/servers/dchub",
             "added_at": "2026-11-07T14:21:09Z",
-            "updated_at": "2026-12-29T14:01:02Z"
+            "updated_at": "2026-12-31T13:30:10Z"
           }
         },
         "description": "Data center and energy orchestration layer. execute_plan, Data Center Power Index (DCPI), grid, gas.",
@@ -6971,7 +6971,7 @@
             "transport": {
               "type": "stdio"
             },
-            "version": "2.12.75"
+            "version": "2.12.76"
           }
         ],
         "remotes": [
@@ -6985,16 +6985,16 @@
           "url": "https://gitlab.com/azmartone671/dchub-mcp-server"
         },
         "title": "DC Hub: Data Center, Colocation, Energy, Power Grid, Gas, Fiber & Site Selection Intelligence",
-        "version": "2.12.75",
+        "version": "2.12.76",
         "websiteUrl": "https://dchub.cloud/?via=directory&src=registry"
       },
       "_meta": {
         "io.modelcontextprotocol.registry/official": {
           "isLatest": true,
-          "publishedAt": "2026-12-29T12:20:00.717354Z",
+          "publishedAt": "2026-12-31T12:39:58.2142Z",
           "status": "active",
-          "statusChangedAt": "2026-12-29T12:20:00.717354Z",
-          "updatedAt": "2026-12-29T12:20:00.717354Z"
+          "statusChangedAt": "2026-12-31T12:39:58.2142Z",
+          "updatedAt": "2026-12-31T12:39:58.2142Z"
         }
       }
     },
