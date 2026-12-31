@@ -1,0 +1,24 @@
+revision: 1
+source:
+  registry: com.transcriptfetch/youtube-transcripts
+title: TranscriptFetch
+description: Get transcripts of YouTube, TikTok and Instagram videos as text with timestamps, search videos, and list the videos of a channel or playlist. Paid, with free credits at sign-up.
+category: media
+website_url: https://transcriptfetch.com
+help_url: https://transcriptfetch.com/docs/mcp
+keywords: [transcript, subtitles, captions, YouTube, TikTok, Instagram]
+official:
+  vendor: TranscriptFetch
+  evidence_url: https://transcriptfetch.com/docs/mcp
+remotes:
+  - id: default
+    label: TranscriptFetch
+    url: https://transcriptfetch.com/mcp
+    allowed_hosts: [transcriptfetch.com]
+    auth:
+      mode: oauth2
+      client_registration: dcr
+      requested_scopes: []
+      authorization_parameters: {}
+      refresh_token_required: false
+      setup_url: https://transcriptfetch.com/docs/mcp
