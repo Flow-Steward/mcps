@@ -1,0 +1,25 @@
+{
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.eventtia/connect",
+    "description": "Manage Eventtia events, attendees, registrations, agendas and check-ins from any AI assistant.",
+    "title": "Eventtia",
+    "version": "1.0.0",
+    "websiteUrl": "https://www.eventtia.com/mcp-server/",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://connect-mcp.eventtia.com/mcp"
+      }
+    ]
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/official": {
+      "status": "active",
+      "statusChangedAt": "2026-11-20T16:24:00.427737Z",
+      "publishedAt": "2026-11-20T16:24:00.427737Z",
+      "updatedAt": "2026-11-20T16:24:00.427737Z",
+      "isLatest": true
+    }
+  }
+}

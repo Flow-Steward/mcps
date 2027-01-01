@@ -1,0 +1,29 @@
+# Checked 2027-01-01 by the vendor: https://www.eventtia.com/mcp-server/ names https://connect-mcp.eventtia.com/mcp; sign-in is OAuth 2.1 with dynamic client registration.
+revision: 1
+source:
+  registry: com.eventtia/connect
+title: Eventtia
+description: "Manage Eventtia events, attendees, registrations, agendas, check-ins and payments from an AI assistant. Create events and sessions, register attendees, manage speakers, and answer questions about event data. Requires an Eventtia account; access follows the signed-in user's Eventtia permissions."
+category: marketing
+website_url: https://www.eventtia.com
+help_url: https://www.eventtia.com/mcp-server/
+keywords:
+- Event management
+- Event registration
+- Attendees
+- Check-in
+official:
+  vendor: Eventtia
+  evidence_url: https://www.eventtia.com/mcp-server/
+remotes:
+- id: default
+  label: Eventtia
+  url: https://connect-mcp.eventtia.com/mcp
+  allowed_hosts:
+  - connect-mcp.eventtia.com
+  auth:
+    mode: oauth2
+    client_registration: dcr
+    requested_scopes:
+    - api_access
+    setup_url: https://www.eventtia.com/mcp-server/
